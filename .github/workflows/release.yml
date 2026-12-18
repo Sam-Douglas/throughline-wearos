@@ -1,7 +1,7 @@
 # Releases a new edition when a change to the standard reaches main.
 # NEED-0003 in idd/standard-shape: a tag never moves, and only a graph that
-# passes `tl check --strict` gets one. NEED-0005: the tag is a semantic
-# version, and the merged pull request's release label picks the bump.
+# passes `tl check --strict` gets one. NEED-0005: each edition is the next
+# number, and its release notes list the items that changed.
 name: release
 
 on:
@@ -22,7 +22,6 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-      pull-requests: read
     concurrency:
       group: release-edition
       cancel-in-progress: false
@@ -46,62 +45,38 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
 
-          # A major version of at most three digits keeps the date tags, such
-          # as v2026.12.18, out of the semantic versions.
-          semver='^v(0|[1-9][0-9]{0,2})\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)$'
-          latest=$(git tag --list 'v*' | grep -E "$semver" | sort -V | tail -n 1 || true)
+          last=$(git tag --list 'v*' | grep -E '^v[1-9][0-9]*$' | sort -V | tail -n 1 || true)
 
-          # Once only: v1.0.0 names the same commit as the last date tag, so
-          # consumers can move to semantic versions with no change of content.
-          if [ -z "$latest" ]; then
+          # Once only: v1 names the same commit as the last date tag, the
+          # scheme before numbered editions.
+          if [ -z "$last" ]; then
             dated=$(git tag --list 'v[0-9][0-9][0-9][0-9].[0-9][0-9].[0-9][0-9]' | sort -V | tail -n 1 || true)
             if [ -n "$dated" ]; then
-              git tag -a v1.0.0 "$(git rev-list -n 1 "$dated")" -m "Wear OS standard v1.0.0"
-              git push origin refs/tags/v1.0.0
-              gh release create v1.0.0 --verify-tag --title "v1.0.0" \
-                --notes "The first semantic version. It holds the same standard as $dated."
-              latest=v1.0.0
+              git tag -a v1 "$(git rev-list -n 1 "$dated")" -m "Wear OS standard v1"
+              git push origin refs/tags/v1
+              gh release create v1 --verify-tag --title "v1" \
+                --notes "The first numbered edition. It holds the same standard as $dated."
+              last=v1
             fi
           fi
 
-          if [ -n "$latest" ] && git diff --quiet "$latest" HEAD -- idd/standard; then
-            echo "idd/standard is unchanged since $latest, so no new edition."
+          if [ -n "$last" ] && git diff --quiet "$last" HEAD -- idd/standard; then
+            echo "idd/standard is unchanged since $last, so no new edition."
             exit 0
           fi
 
-          labels=$(gh api "repos/${GITHUB_REPOSITORY}/commits/${GITHUB_SHA}/pulls" --jq '.[].labels[].name' \
-            | grep -E '^release:(major|minor|patch)$' | sort -u || true)
-          if [ "$(printf '%s' "$labels" | grep -c . || true)" -ne 1 ]; then
-            echo "::error::idd/standard changed, but the merged pull request has no single release label, so no edition was tagged."
-            exit 1
-          fi
-
-          if [ -z "$latest" ]; then
-            next=v1.0.0
-          else
-            IFS=. read -r major minor patch <<< "${latest#v}"
-            case "${labels#release:}" in
-              major) next="v$((major + 1)).0.0" ;;
-              minor) next="v${major}.$((minor + 1)).0" ;;
-              patch) next="v${major}.${minor}.$((patch + 1))" ;;
-            esac
-          fi
-          if git rev-parse -q --verify "refs/tags/$next" >/dev/null; then
-            echo "::error::$next already exists, and a tag never moves."
-            exit 1
-          fi
-
+          next="v$(( ${last#v} + 1 ))"
           git tag -a "$next" -m "Wear OS standard $next"
           git push origin "refs/tags/$next"
           {
-            echo "A ${labels#release:} release."
-            if [ -n "$latest" ]; then
-              echo
-              echo "Changes to the standard since $latest:"
+            if [ -n "$last" ]; then
+              echo "Changes to the standard since $last:"
               echo
               echo '```'
-              tl -C idd/standard diff "$latest" "$next"
+              tl -C idd/standard diff "$last" "$next"
               echo '```'
+            else
+              echo "The first edition of the standard."
             fi
           } > notes.md
           gh release create "$next" --verify-tag --title "$next" --notes-file notes.md

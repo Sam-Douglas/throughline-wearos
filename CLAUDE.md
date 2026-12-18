@@ -20,10 +20,9 @@ tiles. Wear OS app graphs borrow it by URL, a pinned tag and
 
 - Only a person ratifies. Never ratify an item, and never sign for anyone.
 - Never move or delete a tag. A correction is a new tag.
-- A pull request that changes `idd/standard/` carries one label:
-  `release:major`, `release:minor` or `release:patch` (NEED-0005). On merge,
-  `.github/workflows/release.yml` tags and releases the next version. Do not
-  tag by hand.
+- On each merge that changes `idd/standard/`, `.github/workflows/release.yml`
+  tags and releases the next number: v1, v2 and on (NEED-0005). Do not tag by
+  hand.
 - Ratify every item on the branch before merge. CI runs `tl check --strict` on
   both graphs.
 - Work on a branch, not `main`.
