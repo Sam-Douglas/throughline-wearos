@@ -30,7 +30,7 @@ because a tag never moves:
 [[sources]]
 namespace = "wearos"
 url = "https://github.com/Sam-Douglas/throughline-wearos"
-ref = "v2026.12.18"
+ref = "v1.0.0"
 subdir = "idd/standard"
 ```
 
@@ -43,8 +43,17 @@ tl link REQ-0007 wearos:CHK-0002 --type satisfies --stamp
 When you move your pin to a newer tag, `tl check` flags each requirement whose
 linked rule changed.
 
-Each tag is an edition, named for its release date, `vYYYY.MM.DD`. CI tags
-`main` when the standard changes and `tl check --strict` passes.
+Each tag is an edition with a semantic version. The version says how a change
+affects you:
+
+| Bump | What changed | What you do |
+|---|---|---|
+| major | A rule that Play enforces is new, tighter or gone, or an item is gone | Check your requirements before you move your pin |
+| minor | A recommendation is new or changed | Review it when it suits you |
+| patch | Wording only | Nothing |
+
+Each release on GitHub lists the items that changed. The tag `v2026.12.18`
+holds the same standard as `v1.0.0`.
 
 ## Purpose
 

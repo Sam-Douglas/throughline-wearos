@@ -1,7 +1,7 @@
-# Tags a new edition when a change to the standard reaches main.
-# Carries out NEED-0003 in idd/standard-shape: an edition is a date tag,
-# vYYYY.MM.DD, that never moves, and only a graph that passes
-# `tl check --strict` gets one.
+# Releases a new edition when a change to the standard reaches main.
+# NEED-0003 in idd/standard-shape: a tag never moves, and only a graph that
+# passes `tl check --strict` gets one. NEED-0005: the tag is a semantic
+# version, and the merged pull request's release label picks the bump.
 name: release
 
 on:
@@ -16,35 +16,93 @@ jobs:
   check:
     uses: ./.github/workflows/check.yml
 
-  tag:
+  release:
     needs: check
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      pull-requests: read
     concurrency:
-      group: tag-edition
+      group: release-edition
       cancel-in-progress: false
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v5
         with:
           fetch-depth: 0
 
-      - name: Tag a new edition
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install tl
+        run: pip install throughline
+
+      - name: Tag and release a new edition
         run: |
           set -euo pipefail
-          last=$(git tag --list 'v[0-9][0-9][0-9][0-9].[0-9][0-9].[0-9][0-9]' --sort=-v:refname | head -n 1)
-          if [ -n "$last" ] && git diff --quiet "$last" HEAD -- idd/standard; then
-            echo "idd/standard is unchanged since $last, so no new edition."
-            exit 0
-          fi
-          tag="v$(date -u +%Y.%m.%d)"
-          if git rev-parse -q --verify "refs/tags/$tag" >/dev/null; then
-            echo "::warning::$tag already exists, and a tag never moves. Run this workflow again on a later day to tag the change."
-            exit 0
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git tag -a "$tag" -m "Wear OS standard, edition $tag"
-          git push origin "refs/tags/$tag"
-          echo "Tagged $tag at $(git rev-parse --short HEAD)." >> "$GITHUB_STEP_SUMMARY"
+
+          # A major version of at most three digits keeps the date tags, such
+          # as v2026.12.18, out of the semantic versions.
+          semver='^v(0|[1-9][0-9]{0,2})\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)$'
+          latest=$(git tag --list 'v*' | grep -E "$semver" | sort -V | tail -n 1 || true)
+
+          # Once only: v1.0.0 names the same commit as the last date tag, so
+          # consumers can move to semantic versions with no change of content.
+          if [ -z "$latest" ]; then
+            dated=$(git tag --list 'v[0-9][0-9][0-9][0-9].[0-9][0-9].[0-9][0-9]' | sort -V | tail -n 1 || true)
+            if [ -n "$dated" ]; then
+              git tag -a v1.0.0 "$(git rev-list -n 1 "$dated")" -m "Wear OS standard v1.0.0"
+              git push origin refs/tags/v1.0.0
+              gh release create v1.0.0 --verify-tag --title "v1.0.0" \
+                --notes "The first semantic version. It holds the same standard as $dated."
+              latest=v1.0.0
+            fi
+          fi
+
+          if [ -n "$latest" ] && git diff --quiet "$latest" HEAD -- idd/standard; then
+            echo "idd/standard is unchanged since $latest, so no new edition."
+            exit 0
+          fi
+
+          labels=$(gh api "repos/${GITHUB_REPOSITORY}/commits/${GITHUB_SHA}/pulls" --jq '.[].labels[].name' \
+            | grep -E '^release:(major|minor|patch)$' | sort -u || true)
+          if [ "$(printf '%s' "$labels" | grep -c . || true)" -ne 1 ]; then
+            echo "::error::idd/standard changed, but the merged pull request has no single release label, so no edition was tagged."
+            exit 1
+          fi
+
+          if [ -z "$latest" ]; then
+            next=v1.0.0
+          else
+            IFS=. read -r major minor patch <<< "${latest#v}"
+            case "${labels#release:}" in
+              major) next="v$((major + 1)).0.0" ;;
+              minor) next="v${major}.$((minor + 1)).0" ;;
+              patch) next="v${major}.${minor}.$((patch + 1))" ;;
+            esac
+          fi
+          if git rev-parse -q --verify "refs/tags/$next" >/dev/null; then
+            echo "::error::$next already exists, and a tag never moves."
+            exit 1
+          fi
+
+          git tag -a "$next" -m "Wear OS standard $next"
+          git push origin "refs/tags/$next"
+          {
+            echo "A ${labels#release:} release."
+            if [ -n "$latest" ]; then
+              echo
+              echo "Changes to the standard since $latest:"
+              echo
+              echo '```'
+              tl -C idd/standard diff "$latest" "$next"
+              echo '```'
+            fi
+          } > notes.md
+          gh release create "$next" --verify-tag --title "$next" --notes-file notes.md
+          echo "Released $next at $(git rev-parse --short HEAD)." >> "$GITHUB_STEP_SUMMARY"

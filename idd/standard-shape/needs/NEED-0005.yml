@@ -1,0 +1,16 @@
+uid: NEED-0005
+type: need
+status: proposed
+title: An edition's version says how it affects consumers
+text: Each edition is a semantic version tag. A major bump adds, tightens or removes
+  a rule that Play enforces, or removes any item. A minor bump adds or changes a
+  recommendation, and a patch changes wording only.
+rationale: The version describes the standard's own change, and the source items
+  hold the versions of Google's pages.
+normative: true
+links:
+- target: DOM-0001
+  type: derives_from
+  stamp: sha256:e262822fdd6984c758e1b2b8d482b4f70b5626ef010512af4cc6bc9daa06361a
+attrs:
+  origin: ai

@@ -5,6 +5,7 @@ name: check
 
 on:
   pull_request:
+    types: [opened, synchronize, reopened, labeled, unlabeled]
   workflow_dispatch:
   workflow_call:
   # tl moves under this graph, not with it. Consumers compose the standard with
@@ -32,11 +33,34 @@ jobs:
       - name: Install tl
         run: pip install throughline
 
+      # Strict on both graphs: a pull request merges only when every item it
+      # proposes is ratified, so main holds only signed items.
       - name: Strict check of the standard
         run: tl -C idd/standard check --strict
 
-      - name: Check of the shape graph
-        run: tl -C idd/standard-shape check
+      - name: Strict check of the shape graph
+        run: tl -C idd/standard-shape check --strict
 
       - name: Docs match the graph
         run: tl -C idd/standard docs --check docs/standard.md
+
+      # NEED-0005: a pull request that changes the standard carries exactly one
+      # release label, so every change to the standard merges with its version
+      # decided.
+      - name: Release label
+        if: github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          LABELS: ${{ join(github.event.pull_request.labels.*.name, ' ') }}
+        run: |
+          set -euo pipefail
+          if git diff --quiet "$BASE" HEAD -- idd/standard; then
+            echo "idd/standard is unchanged, so no release label is needed."
+            exit 0
+          fi
+          found=$(printf '%s\n' $LABELS | grep -cE '^release:(major|minor|patch)$' || true)
+          if [ "$found" -ne 1 ]; then
+            echo "::error::This pull request changes idd/standard. Give it exactly one label: release:major, release:minor or release:patch."
+            exit 1
+          fi
+          echo "Release label: $(printf '%s\n' $LABELS | grep -E '^release:')"
