@@ -1,6 +1,6 @@
 uid: SRC-0002
 type: source
-status: proposed
+status: ratified
 title: Wear OS UI design overview
 text: Named Material 3 Expressive as the design system for phone, watch and tablet,
   and linked guides for apps, tiles and layouts. It gave no numeric design rules
@@ -10,3 +10,15 @@ attrs:
   path: https://developer.android.com/design/ui/wear
   read: '2026-12-18'
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T17:29:09Z'
+  fingerprint: sha256:bc7cdbc291e18c2302d3ded095ee88432f40a340d283f68f80a9516ed62bfd0e
+  content:
+    type: source
+    text: Named Material 3 Expressive as the design system for phone, watch and tablet,
+      and linked guides for apps, tiles and layouts. It gave no numeric design rules
+      and no announcement date.
+    normative: true
+    derived: false
+    attrs: {}

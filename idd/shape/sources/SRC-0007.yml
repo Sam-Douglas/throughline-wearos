@@ -1,6 +1,6 @@
 uid: SRC-0007
 type: source
-status: proposed
+status: ratified
 title: Android Kotlin style guide
 text: Set Android's Kotlin rules for source files, formatting, naming and KDoc, among
   them four-space indents and a 100-column limit.
@@ -9,3 +9,14 @@ attrs:
   path: https://developer.android.com/kotlin/style-guide
   read: '2026-12-18'
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T17:29:21Z'
+  fingerprint: sha256:13d7b59c4a5524858abd63c6d95b17783fd9b13564d095c2d843666affda00b6
+  content:
+    type: source
+    text: Set Android's Kotlin rules for source files, formatting, naming and KDoc,
+      among them four-space indents and a 100-column limit.
+    normative: true
+    derived: false
+    attrs: {}

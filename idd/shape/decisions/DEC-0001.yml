@@ -1,0 +1,15 @@
+uid: DEC-0001
+type: decision
+status: proposed
+title: Name the graph standard
+text: The work is a standard, so the graph is idd/standard/. Consumers choose their
+  own namespace for it when they borrow it.
+normative: true
+links:
+- target: DOM-0001
+  type: derives_from
+  stamp: sha256:d18b9c343fa73b71d6e819bd46817f51c26d6fd64ada84450836c0314cc4f7f9
+attrs:
+  kind: name
+  dir: standard
+  origin: ai

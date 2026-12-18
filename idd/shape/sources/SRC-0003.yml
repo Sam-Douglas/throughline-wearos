@@ -1,6 +1,6 @@
 uid: SRC-0003
 type: source
-status: proposed
+status: ratified
 title: Wear OS tile layouts guide
 text: Gave two fixed-height tile templates and layout guidance for each kind of tile,
   with slot counts for smaller and larger screens. Its design kit and paths carried
@@ -10,3 +10,15 @@ attrs:
   path: https://developer.android.com/design/ui/wear/guides/surfaces/tiles-layouts
   read: '2026-12-18'
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T17:29:13Z'
+  fingerprint: sha256:cadf13e355f03ad93f318965144565e201b558bb6bc7969a4c957fece4ec673e
+  content:
+    type: source
+    text: Gave two fixed-height tile templates and layout guidance for each kind
+      of tile, with slot counts for smaller and larger screens. Its design kit and
+      paths carried Material 2.5 names.
+    normative: true
+    derived: false
+    attrs: {}

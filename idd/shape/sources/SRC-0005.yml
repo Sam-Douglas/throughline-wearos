@@ -1,6 +1,6 @@
 uid: SRC-0005
 type: source
-status: proposed
+status: ratified
 title: Wear OS Data Layer API overview
 text: Advised the Data Layer only for exchange between watch and phone, and an app's
   own cloud endpoints for sync and fetch. Play services required the same package
@@ -10,3 +10,15 @@ attrs:
   path: https://developer.android.com/training/wearables/data/overview
   read: '2026-12-18'
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T17:29:18Z'
+  fingerprint: sha256:2787aeea4e9dae7551caefd9ee4010c6e5b06358d3c34c93b227e10fdc955de2
+  content:
+    type: source
+    text: Advised the Data Layer only for exchange between watch and phone, and an
+      app's own cloud endpoints for sync and fetch. Play services required the same
+      package name and signature on both apps.
+    normative: true
+    derived: false
+    attrs: {}

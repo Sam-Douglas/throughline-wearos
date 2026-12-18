@@ -1,0 +1,38 @@
+uid: DOM-0001
+type: domain
+status: proposed
+title: A Wear OS rules standard for app graphs to borrow
+text: A reusable standard of Wear OS and Google Play rules for watch apps and the
+  widgets they ship, such as tiles and complications. Wear OS app graphs borrow it
+  by URL and a pinned tag. Each item restates one Google rule and cites its source
+  and version. It holds nothing about any one app, and it does not cover watch faces.
+rationale: Watch faces use Watch Face Format, a separate kind of artifact with its
+  own rules.
+normative: true
+links:
+- target: SRC-0001
+  type: derives_from
+  stamp: sha256:3430b9c8994efc4e073c3941fb5aa0b0f22d6752a903b1f430cf5bdde34b095b
+- target: SRC-0002
+  type: derives_from
+  stamp: sha256:bc7cdbc291e18c2302d3ded095ee88432f40a340d283f68f80a9516ed62bfd0e
+- target: SRC-0003
+  type: derives_from
+  stamp: sha256:cadf13e355f03ad93f318965144565e201b558bb6bc7969a4c957fece4ec673e
+- target: SRC-0004
+  type: derives_from
+  stamp: sha256:6a3cbfa2f52483d17822874b2544b32cb866b9742cbac3ea950d6abc9ddc0b24
+- target: SRC-0005
+  type: derives_from
+  stamp: sha256:2787aeea4e9dae7551caefd9ee4010c6e5b06358d3c34c93b227e10fdc955de2
+- target: SRC-0006
+  type: derives_from
+  stamp: sha256:377ceb54b547d64a7c4a36c3f2b64123e4551a7b8a9e1825ed6a4e11a5df04d8
+- target: SRC-0007
+  type: derives_from
+  stamp: sha256:13d7b59c4a5524858abd63c6d95b17783fd9b13564d095c2d843666affda00b6
+- target: SRC-0008
+  type: derives_from
+  stamp: sha256:79cd03f2f179cc8327ca0ecb1e41f4405d83e0b573e95e57476de1ae1551d37c
+attrs:
+  origin: ai

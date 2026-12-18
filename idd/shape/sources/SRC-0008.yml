@@ -1,6 +1,6 @@
 uid: SRC-0008
 type: source
-status: proposed
+status: ratified
 title: Guide to app architecture
 text: Recommended at least a UI layer and a data layer, with separation of concerns,
   a single source of truth and unidirectional data flow. It called these recommendations
@@ -10,3 +10,15 @@ attrs:
   path: https://developer.android.com/topic/architecture
   read: '2026-12-18'
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T17:29:22Z'
+  fingerprint: sha256:79cd03f2f179cc8327ca0ecb1e41f4405d83e0b573e95e57476de1ae1551d37c
+  content:
+    type: source
+    text: Recommended at least a UI layer and a data layer, with separation of concerns,
+      a single source of truth and unidirectional data flow. It called these recommendations
+      not mandatory.
+    normative: true
+    derived: false
+    attrs: {}
