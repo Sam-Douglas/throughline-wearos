@@ -1,0 +1,17 @@
+uid: NEED-0002
+type: need
+status: proposed
+title: A changed Google rule flags what rests on it
+text: Each rule item cites the Google page it restates and that page's version as
+  read. The version is the page's own date, from its version history or footer, plus
+  the day of the read. When a page changes, a re-read amends its source item, and
+  tl flags every rule item resting on it.
+rationale: Google revises these pages without notice, and two pages lagged the Play
+  API rule by a year.
+normative: true
+links:
+- target: DOM-0001
+  type: derives_from
+  stamp: sha256:3bbdc21554b71758b944278f77c5dd272f9368cbc6b1c142a37b77449b0bc2ec
+attrs:
+  origin: ai
