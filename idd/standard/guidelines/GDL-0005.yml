@@ -17,11 +17,11 @@ attrs:
   origin: ai
 ratifications:
 - by: Sam Douglas
-  at: '2026-12-18T18:10:19Z'
-  fingerprint: sha256:b0695419a33bc98d0c5fe420b428c32d26980faf912ec2628426cd588fec92fb
+  at: '2026-12-18T18:22:47Z'
+  fingerprint: sha256:a4d910fd346d2d4d2b8cbbbdbb540a9baf061a8ae7e082e6c3f5338b8989b542
   content:
     type: guideline
-    text: A non-standalone app detects when the phone app is missing and prompts
+    text: A non-standalone app detects when its companion app is missing and prompts
       the user to install it.
     normative: true
     derived: false

@@ -19,8 +19,8 @@ attrs:
   origin: ai
 ratifications:
 - by: Sam Douglas
-  at: '2026-12-18T18:10:16Z'
-  fingerprint: sha256:110302fe2917e720f62a6864372c14dbec406b910fcbe8ff6f24a4899d302429
+  at: '2026-12-18T18:22:45Z'
+  fingerprint: sha256:a494734813b72b10c102a6177bb1b19c2136b45252d074c9ee02dead017e3ac3
   content:
     type: guideline
     text: The app manifest sets com.google.android.wearable.standalone to true for
@@ -28,4 +28,4 @@ ratifications:
     normative: true
     derived: false
     attrs:
-      binding: enforced
+      binding: recommended
