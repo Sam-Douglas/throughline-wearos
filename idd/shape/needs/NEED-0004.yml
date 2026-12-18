@@ -1,0 +1,22 @@
+uid: NEED-0004
+type: need
+status: proposed
+title: Each rule says how strongly it binds
+text: Each rule item states whether Play enforces it or Google only recommends it.
+  A consumer can then treat a Play rule as a release gate, and a recommendation as
+  a default it may leave with a reason.
+rationale: The architecture guide calls its recommendations not mandatory, but the
+  quality checklist can block a Play release.
+normative: true
+links:
+- target: DOM-0001
+  type: derives_from
+  stamp: sha256:3bbdc21554b71758b944278f77c5dd272f9368cbc6b1c142a37b77449b0bc2ec
+- target: SRC-0001
+  type: derives_from
+  stamp: sha256:3430b9c8994efc4e073c3941fb5aa0b0f22d6752a903b1f430cf5bdde34b095b
+- target: SRC-0008
+  type: derives_from
+  stamp: sha256:79cd03f2f179cc8327ca0ecb1e41f4405d83e0b573e95e57476de1ae1551d37c
+attrs:
+  origin: ai
