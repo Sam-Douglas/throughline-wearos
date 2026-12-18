@@ -1,0 +1,17 @@
+uid: GDL-0002
+type: guideline
+status: proposed
+title: The manifest declares standalone or not
+text: The app manifest sets com.google.android.wearable.standalone to true for a
+  standalone app, or false for a non-standalone app.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:3fe9fc2744e036eaf8e65111a44a27f282a6bd6ac0faee3eb657543bfc2fda98
+- target: SRC-0004
+  type: derives_from
+  stamp: sha256:a41b840b14827e728d58a28475be1186888a4afe3f1abe926a3ba8d32d140dc0
+attrs:
+  binding: enforced
+  origin: ai

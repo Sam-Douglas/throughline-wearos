@@ -1,0 +1,17 @@
+uid: GDL-0011
+type: guideline
+status: proposed
+title: The app has a UI layer and a data layer
+text: The app separates at least a UI layer and a data layer, and adds a domain layer
+  only where it needs one.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:3fe9fc2744e036eaf8e65111a44a27f282a6bd6ac0faee3eb657543bfc2fda98
+- target: SRC-0008
+  type: derives_from
+  stamp: sha256:97a3af937c42c64716505cacdadf5d4df16b2f8e3ffa5df2096e2604abc822ef
+attrs:
+  binding: recommended
+  origin: ai

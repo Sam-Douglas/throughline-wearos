@@ -1,0 +1,17 @@
+uid: GDL-0008
+type: guideline
+status: proposed
+title: Tiles use a layout template
+text: Each tile builds on a tile layout template, and keeps the template's label,
+  progress indicator and bottom chip as designed.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:3fe9fc2744e036eaf8e65111a44a27f282a6bd6ac0faee3eb657543bfc2fda98
+- target: SRC-0003
+  type: derives_from
+  stamp: sha256:1aab5b7e1a7a23edd1d238b0079c9adc7c2a98d7a0c2b1f52f9b4a9cbf3725b9
+attrs:
+  binding: recommended
+  origin: ai

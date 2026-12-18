@@ -1,0 +1,16 @@
+uid: GDL-0009
+type: guideline
+status: proposed
+title: The app follows Material 3 Expressive for Wear OS
+text: The app follows Material 3 Expressive, the Wear OS design system.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:3fe9fc2744e036eaf8e65111a44a27f282a6bd6ac0faee3eb657543bfc2fda98
+- target: SRC-0002
+  type: derives_from
+  stamp: sha256:3ee06a81903116706e0f7d02390e4f5f3e6e41f900d7fb2cca5c3f7e933e6bcf
+attrs:
+  binding: recommended
+  origin: ai
