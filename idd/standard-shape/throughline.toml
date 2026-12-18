@@ -1,5 +1,5 @@
 [project]
-name = "shape"
+name = "standard-shape"
 format_version = 6
 # The language this project's filters are in, in its coverage rules and its
 # documents (SR-0337): a GQL search condition over the item, as in
@@ -143,3 +143,10 @@ attrs.grounding = { type = "enum", values = ["root", "delivery-root", "grounded"
 [types.constraint]
 # throughline shape: every item records where it came from
 attrs.origin = { type = "enum", values = ["human", "ai", "hybrid"] }
+
+# The graph this shaping produced. Composed so `tl context`
+# here shows the whole picture; the namespace is its name, cut to
+# leave room for its longest register prefix.
+[[sources]]
+namespace = "standard"
+path = "../standard"

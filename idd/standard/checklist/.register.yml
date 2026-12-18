@@ -1,0 +1,4 @@
+prefix: CHK
+digits: 4
+title: Checklist register
+type: checklist_item
