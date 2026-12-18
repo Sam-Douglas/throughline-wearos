@@ -1,0 +1,11 @@
+uid: SRC-0006
+type: source
+status: proposed
+title: Play target API level requirements
+text: Required new Wear OS apps and updates to target Android 15 (API 35) or higher
+  from 31 August 2026. The floor before that was API 34, from 31 August 2025.
+normative: true
+attrs:
+  path: https://support.google.com/googleplay/android-developer/answer/11926878
+  read: '2026-12-18'
+  origin: ai

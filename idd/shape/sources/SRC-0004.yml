@@ -1,0 +1,12 @@
+uid: SRC-0004
+type: source
+status: proposed
+title: Standalone and non-standalone Wear OS apps
+text: Defined standalone and non-standalone watch apps by the manifest flag com.google.android.wearable.standalone.
+  Play used the flag to decide visibility on watches with no paired phone. The page
+  still gave API 34 as the target floor for new apps.
+normative: true
+attrs:
+  path: https://developer.android.com/training/wearables/overlays/independent-vs-dependent
+  read: '2026-12-18'
+  origin: ai
