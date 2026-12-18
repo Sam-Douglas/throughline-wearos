@@ -1,0 +1,50 @@
+# Tags a new edition when a change to the standard reaches main.
+# Carries out NEED-0003 in idd/standard-shape: an edition is a date tag,
+# vYYYY.MM.DD, that never moves, and only a graph that passes
+# `tl check --strict` gets one.
+name: release
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    uses: ./.github/workflows/check.yml
+
+  tag:
+    needs: check
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: tag-edition
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: Tag a new edition
+        run: |
+          set -euo pipefail
+          last=$(git tag --list 'v[0-9][0-9][0-9][0-9].[0-9][0-9].[0-9][0-9]' --sort=-v:refname | head -n 1)
+          if [ -n "$last" ] && git diff --quiet "$last" HEAD -- idd/standard; then
+            echo "idd/standard is unchanged since $last, so no new edition."
+            exit 0
+          fi
+          tag="v$(date -u +%Y.%m.%d)"
+          if git rev-parse -q --verify "refs/tags/$tag" >/dev/null; then
+            echo "::warning::$tag already exists, and a tag never moves. Run this workflow again on a later day to tag the change."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git tag -a "$tag" -m "Wear OS standard, edition $tag"
+          git push origin "refs/tags/$tag"
+          echo "Tagged $tag at $(git rev-parse --short HEAD)." >> "$GITHUB_STEP_SUMMARY"

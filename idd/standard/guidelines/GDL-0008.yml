@@ -3,7 +3,7 @@ type: guideline
 status: ratified
 title: Tiles use a layout template
 text: Each tile builds on a tile layout template, and keeps the template's label,
-  progress indicator and bottom chip as designed.
+  progress indicator and bottom chip in their template style and position.
 normative: true
 links:
 - target: INT-0001
@@ -17,12 +17,12 @@ attrs:
   origin: ai
 ratifications:
 - by: Sam Douglas
-  at: '2026-12-18T18:10:21Z'
-  fingerprint: sha256:bb605be9be68da1162c2d4054c937a188f5679d2dd0cf07340614b3f841e0e81
+  at: '2026-12-18T18:22:50Z'
+  fingerprint: sha256:db23cab06bea3f7291276813e79f987f95a6a65a44003f2b32a1e516104f0a56
   content:
     type: guideline
     text: Each tile builds on a tile layout template, and keeps the template's label,
-      progress indicator and bottom chip as designed.
+      progress indicator and bottom chip in their template style and position.
     normative: true
     derived: false
     attrs:

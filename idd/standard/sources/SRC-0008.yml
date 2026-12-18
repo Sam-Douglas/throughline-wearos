@@ -1,6 +1,6 @@
 uid: SRC-0008
 type: source
-status: proposed
+status: ratified
 title: Guide to app architecture
 text: Recommends the layers of an Android app and the principles that join them,
   and calls these recommendations not mandatory.
@@ -10,3 +10,16 @@ attrs:
   page_date: '2026-10-05'
   read: '2026-12-18'
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:12:12Z'
+  fingerprint: sha256:97a3af937c42c64716505cacdadf5d4df16b2f8e3ffa5df2096e2604abc822ef
+  content:
+    type: source
+    text: Recommends the layers of an Android app and the principles that join them,
+      and calls these recommendations not mandatory.
+    normative: true
+    derived: false
+    attrs:
+      page_date: '2026-10-05'
+      url: https://developer.android.com/topic/architecture

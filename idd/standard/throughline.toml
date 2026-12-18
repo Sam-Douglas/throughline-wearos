@@ -12,9 +12,15 @@ filter_language = "gql"
 # it and it is never flagged 'unserved'.
 [grounding]
 # throughline shape: DEC-0003 — Sources register
-root_types = ["intent", "business_need", "risk", "constraint", "assumption", "non_goal",
-              "source"]
-delivery_roots = ["intent", "business_need", "risk", "constraint"]
+# the standard has no business_need type
+# the standard has no risk type
+# the standard has no constraint type
+# the standard has no assumption type
+root_types = ["intent", "non_goal", "source"]
+# the standard has no business_need type
+# the standard has no risk type
+# the standard has no constraint type
+delivery_roots = ["intent"]
 ground_link_types = ["derives_from", "mitigates", "implements", "verifies"]
 ai_origins = ["ai", "hybrid"]
 
@@ -27,15 +33,11 @@ normative = false
 # throughline shape: every item records where it came from
 attrs.origin = { type = "enum", values = ["human", "ai", "hybrid"] }
 
-[types.requirement]
-attrs.priority = { type = "enum", values = ["must", "should", "could"], normative = true }
-attrs.origin   = { type = "enum", values = ["human", "ai", "hybrid"] }
+# the standard holds no requirements, NFRs or tests (shape NG-0001 to NG-0003)
 
-[types.nfr]
-attrs.origin = { type = "enum", values = ["human", "ai", "hybrid"] }
+# the standard holds no requirements, NFRs or tests (shape NG-0001 to NG-0003)
 
-[types.test]
-normative = false
+# the standard holds no requirements, NFRs or tests (shape NG-0001 to NG-0003)
 
 # A non_goal records deliberately-excluded scope — the object a human points at
 # to reject a category of proposed work. Passive by design: throughline surfaces
