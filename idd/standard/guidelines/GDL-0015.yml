@@ -1,9 +1,12 @@
 uid: GDL-0015
 type: guideline
 status: proposed
-title: Screens show a clock, except brief ones and pickers
-text: An app screen shows a clock with the current time at the top. A temporary dialog,
-  a confirmation or a picker shows no clock.
+title: Screens show a clock, except brief ones
+text: An app screen shows a clock with the current time at the top. A screen the
+  user sees only briefly, such as a confirmation or a picker that sets one value,
+  shows no clock.
+rationale: Google's reason is that the user sees such a screen only briefly, so a
+  picker on a main screen keeps its clock.
 normative: true
 links:
 - target: INT-0001

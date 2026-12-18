@@ -456,9 +456,11 @@ An app may depart from a recommendation. Record the reason in your graph.
 
 **binding**: recommended · **origin**: ai
 
-**GDL-0015 — Screens show a clock, except brief ones and pickers** — `guideline`, status `proposed`
+**GDL-0015 — Screens show a clock, except brief ones** — `guideline`, status `proposed`
 
-> An app screen shows a clock with the current time at the top. A temporary dialog, a confirmation or a picker shows no clock.
+> An app screen shows a clock with the current time at the top. A screen the user sees only briefly, such as a confirmation or a picker that sets one value, shows no clock.
+
+*Rationale:* Google's reason is that the user sees such a screen only briefly, so a picker on a main screen keeps its clock.
 
 *Derives from:* INT-0001, SRC-0009
 *Relates:* NG-0013
