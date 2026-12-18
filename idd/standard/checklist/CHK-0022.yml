@@ -1,0 +1,20 @@
+uid: CHK-0022
+type: checklist_item
+status: proposed
+title: Watch and phone apps share package name and signing key
+text: If the Wear app has a phone app, both apps use the same package name and the
+  same signing key.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:3fe9fc2744e036eaf8e65111a44a27f282a6bd6ac0faee3eb657543bfc2fda98
+- target: SRC-0001
+  type: derives_from
+  stamp: sha256:ea9a09f170375d99335dd12250b8be4b0ee09fc4c5f86f495c226b0a8d510809
+- target: SRC-0005
+  type: derives_from
+  stamp: sha256:6077366fc84462ff6cae76a73c6ed838f6d19f2b091259c9a04368a7e1a2a334
+attrs:
+  source_ref: WO-G7
+  origin: ai

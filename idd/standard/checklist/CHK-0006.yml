@@ -1,0 +1,17 @@
+uid: CHK-0006
+type: checklist_item
+status: proposed
+title: The launcher shows the right icon and name
+text: The app launcher shows the app's icon and name correctly, consistent with the
+  device.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:3fe9fc2744e036eaf8e65111a44a27f282a6bd6ac0faee3eb657543bfc2fda98
+- target: SRC-0001
+  type: derives_from
+  stamp: sha256:ea9a09f170375d99335dd12250b8be4b0ee09fc4c5f86f495c226b0a8d510809
+attrs:
+  source_ref: WO-V6
+  origin: ai

@@ -1,0 +1,13 @@
+uid: NG-0015
+type: non_goal
+status: proposed
+title: 'WO-P9 does not apply: retired'
+text: The checklist retired WO-P9, and it is no longer a requirement.
+normative: false
+links:
+- target: SRC-0001
+  type: derives_from
+  stamp: sha256:ea9a09f170375d99335dd12250b8be4b0ee09fc4c5f86f495c226b0a8d510809
+attrs:
+  source_ref: WO-P9
+  origin: ai

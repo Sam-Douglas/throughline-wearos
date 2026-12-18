@@ -1,0 +1,14 @@
+uid: NG-0002
+type: non_goal
+status: proposed
+title: 'WO-P3 does not apply: watch faces'
+text: WO-P3 sets a rule for installing and personalising a watch face. The standard
+  does not cover watch faces.
+normative: false
+links:
+- target: SRC-0001
+  type: derives_from
+  stamp: sha256:ea9a09f170375d99335dd12250b8be4b0ee09fc4c5f86f495c226b0a8d510809
+attrs:
+  source_ref: WO-P3
+  origin: ai

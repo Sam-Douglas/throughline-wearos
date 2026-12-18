@@ -1,0 +1,14 @@
+uid: NG-0006
+type: non_goal
+status: proposed
+title: 'WO-G4 does not apply: watch faces'
+text: WO-G4 sets a rule for watch face Play listing icons. The standard does not
+  cover watch faces.
+normative: false
+links:
+- target: SRC-0001
+  type: derives_from
+  stamp: sha256:ea9a09f170375d99335dd12250b8be4b0ee09fc4c5f86f495c226b0a8d510809
+attrs:
+  source_ref: WO-G4
+  origin: ai
