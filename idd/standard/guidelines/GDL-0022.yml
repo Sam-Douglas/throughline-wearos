@@ -1,6 +1,6 @@
 uid: GDL-0022
 type: guideline
-status: proposed
+status: ratified
 title: Apps support 64-bit devices
 text: A Wear OS app supports 64-bit devices. Google requires this from 15 September
   2026.
@@ -15,3 +15,15 @@ links:
 attrs:
   binding: enforced
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T21:42:08Z'
+  fingerprint: sha256:7b77e4f81685350c65eb77ce2f15e6a3845cab718990b1fbff8e5c46d320474b
+  content:
+    type: guideline
+    text: A Wear OS app supports 64-bit devices. Google requires this from 15 September
+      2026.
+    normative: true
+    derived: false
+    attrs:
+      binding: enforced

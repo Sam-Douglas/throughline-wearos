@@ -1,6 +1,6 @@
 uid: GDL-0021
 type: guideline
-status: proposed
+status: ratified
 title: Outer margins are percentages
 text: The app sets outer margins as percentages of the screen size. The display then
   does not clip content at the top or bottom.
@@ -18,3 +18,15 @@ links:
 attrs:
   binding: recommended
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T21:42:08Z'
+  fingerprint: sha256:5e96cb9f6c58e667f0db564e7c8412cb1ab5edc288632ce3cf74e99fe90696b7
+  content:
+    type: guideline
+    text: The app sets outer margins as percentages of the screen size. The display
+      then does not clip content at the top or bottom.
+    normative: true
+    derived: false
+    attrs:
+      binding: recommended

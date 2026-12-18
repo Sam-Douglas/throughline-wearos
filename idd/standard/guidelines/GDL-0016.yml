@@ -1,6 +1,6 @@
 uid: GDL-0016
 type: guideline
-status: proposed
+status: ratified
 title: A screen scrolls in one direction
 text: An app screen uses a vertical layout and does not combine vertical and horizontal
   scrolling. A panning screen, such as a map, is exempt.
@@ -19,3 +19,15 @@ links:
 attrs:
   binding: recommended
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T21:42:05Z'
+  fingerprint: sha256:6eaee9342bc8b430daec3d990153cb2b8a1f399540c8c97351f0760985808666
+  content:
+    type: guideline
+    text: An app screen uses a vertical layout and does not combine vertical and
+      horizontal scrolling. A panning screen, such as a map, is exempt.
+    normative: true
+    derived: false
+    attrs:
+      binding: recommended

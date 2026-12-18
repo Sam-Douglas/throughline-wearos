@@ -1,6 +1,6 @@
 uid: GDL-0017
 type: guideline
-status: proposed
+status: ratified
 title: Actions are inline, with an icon and a label
 text: The app shows every action inline, including the entry points to settings and
   preferences. An action has both an icon and a label when possible.
@@ -17,3 +17,15 @@ links:
 attrs:
   binding: recommended
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T21:42:05Z'
+  fingerprint: sha256:744bdd54a4e457f643dab30be38681b671aa75e382ffc51bcf75ac645d9b6714
+  content:
+    type: guideline
+    text: The app shows every action inline, including the entry points to settings
+      and preferences. An action has both an icon and a label when possible.
+    normative: true
+    derived: false
+    attrs:
+      binding: recommended

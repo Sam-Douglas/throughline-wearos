@@ -322,13 +322,15 @@ holds its checklist ID.
 
 *Ratified by:* Sam Douglas
 
-**GDL-0022 — Apps support 64-bit devices** — `guideline`, status `proposed`
+**GDL-0022 — Apps support 64-bit devices** — `guideline`, status `ratified`
 
 > A Wear OS app supports 64-bit devices. Google requires this from 15 September 2026.
 
 *Derives from:* INT-0001, SRC-0001
 
 **binding**: enforced · **origin**: ai
+
+*Ratified by:* Sam Douglas
 <!-- tl:end -->
 
 ## Guidelines that Google recommends
@@ -447,7 +449,7 @@ An app may depart from a recommendation. Record the reason in your graph.
 
 *Ratified by:* Sam Douglas
 
-**GDL-0014 — No scroll bar unless the whole view scrolls** — `guideline`, status `proposed`
+**GDL-0014 — No scroll bar unless the whole view scrolls** — `guideline`, status `ratified`
 
 > A screen shows a scroll bar only if its entire view scrolls. A picker screen shows none, because only its columns scroll.
 
@@ -456,7 +458,9 @@ An app may depart from a recommendation. Record the reason in your graph.
 
 **binding**: recommended · **origin**: ai
 
-**GDL-0015 — Screens show a clock, except brief ones** — `guideline`, status `proposed`
+*Ratified by:* Sam Douglas
+
+**GDL-0015 — Screens show a clock, except brief ones** — `guideline`, status `ratified`
 
 > An app screen shows a clock with the current time at the top. A screen the user sees only briefly, such as a confirmation or a picker that sets one value, shows no clock.
 
@@ -467,7 +471,9 @@ An app may depart from a recommendation. Record the reason in your graph.
 
 **binding**: recommended · **origin**: ai
 
-**GDL-0016 — A screen scrolls in one direction** — `guideline`, status `proposed`
+*Ratified by:* Sam Douglas
+
+**GDL-0016 — A screen scrolls in one direction** — `guideline`, status `ratified`
 
 > An app screen uses a vertical layout and does not combine vertical and horizontal scrolling. A panning screen, such as a map, is exempt.
 
@@ -478,7 +484,9 @@ An app may depart from a recommendation. Record the reason in your graph.
 
 **binding**: recommended · **origin**: ai
 
-**GDL-0017 — Actions are inline, with an icon and a label** — `guideline`, status `proposed`
+*Ratified by:* Sam Douglas
+
+**GDL-0017 — Actions are inline, with an icon and a label** — `guideline`, status `ratified`
 
 > The app shows every action inline, including the entry points to settings and preferences. An action has both an icon and a label when possible.
 
@@ -488,7 +496,9 @@ An app may depart from a recommendation. Record the reason in your graph.
 
 **binding**: recommended · **origin**: ai
 
-**GDL-0018 — Labels orient the user in long mixed content** — `guideline`, status `proposed`
+*Ratified by:* Sam Douglas
+
+**GDL-0018 — Labels orient the user in long mixed content** — `guideline`, status `ratified`
 
 > A long view with mixed content uses section breaks and labels to orient the user. A dialog with a single content type has no label.
 
@@ -496,7 +506,9 @@ An app may depart from a recommendation. Record the reason in your graph.
 
 **binding**: recommended · **origin**: ai
 
-**GDL-0019 — The primary action is near the top of a long page** — `guideline`, status `proposed`
+*Ratified by:* Sam Douglas
+
+**GDL-0019 — The primary action is near the top of a long page** — `guideline`, status `ratified`
 
 > On a long page, an unambiguous primary action is near the top, not at the bottom.
 
@@ -504,7 +516,9 @@ An app may depart from a recommendation. Record the reason in your graph.
 
 **binding**: recommended · **origin**: ai
 
-**GDL-0020 — Non-scrolling screens fill the display** — `guideline`, status `proposed`
+*Ratified by:* Sam Douglas
+
+**GDL-0020 — Non-scrolling screens fill the display** — `guideline`, status `ratified`
 
 > On a non-scrolling screen, content fills the width and height inside the margins at every screen size. No component keeps a fixed width that leaves space unused.
 
@@ -513,7 +527,9 @@ An app may depart from a recommendation. Record the reason in your graph.
 
 **binding**: recommended · **origin**: ai
 
-**GDL-0021 — Outer margins are percentages** — `guideline`, status `proposed`
+*Ratified by:* Sam Douglas
+
+**GDL-0021 — Outer margins are percentages** — `guideline`, status `ratified`
 
 > The app sets outer margins as percentages of the screen size. The display then does not clip content at the top or bottom.
 
@@ -521,6 +537,8 @@ An app may depart from a recommendation. Record the reason in your graph.
 *Refines:* CHK-0013
 
 **binding**: recommended · **origin**: ai
+
+*Ratified by:* Sam Douglas
 <!-- tl:end -->
 
 ## Checklist IDs that do not apply
@@ -614,15 +632,19 @@ Each source records the page, the page's own date and the day of the read.
 
 *Ratified by:* Sam Douglas
 
-**SRC-0009 — Best practices for designing Wear OS apps** — `source`, status `proposed`
+**SRC-0009 — Best practices for designing Wear OS apps** — `source`, status `ratified`
 
 > Gives do and don't examples for app screens: layout, time, actions, labels, scroll bar, screen sizes and margins. WO-V8 links to its scroll bar section.
 
 **url**: https://developer.android.com/design/ui/wear/guides/surfaces/apps/best-practices · **page_date**: 2025-05-20 · **read**: 2026-12-18 · **origin**: ai
 
-**SRC-0010 — Wear OS non-scrolling app layouts** — `source`, status `proposed`
+*Ratified by:* Sam Douglas
+
+**SRC-0010 — Wear OS non-scrolling app layouts** — `source`, status `ratified`
 
 > Lists the screens that do not scroll as a whole, which include steppers, time pickers and date pickers. It says a picker has scrollable sections.
 
 **url**: https://developer.android.com/design/ui/wear/guides/surfaces/apps/layouts/non-scrolling · **page_date**: 2025-08-25 · **read**: 2026-12-18 · **origin**: ai
+
+*Ratified by:* Sam Douglas
 <!-- tl:end -->

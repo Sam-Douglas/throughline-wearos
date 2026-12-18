@@ -1,6 +1,6 @@
 uid: GDL-0015
 type: guideline
-status: proposed
+status: ratified
 title: Screens show a clock, except brief ones
 text: An app screen shows a clock with the current time at the top. A screen the
   user sees only briefly, such as a confirmation or a picker that sets one value,
@@ -21,3 +21,16 @@ links:
 attrs:
   binding: recommended
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T21:42:04Z'
+  fingerprint: sha256:58607f132c6ff8d4042ee8f3ca87b468b30e6fbdd2449dcd0e74d308078c855a
+  content:
+    type: guideline
+    text: An app screen shows a clock with the current time at the top. A screen
+      the user sees only briefly, such as a confirmation or a picker that sets one
+      value, shows no clock.
+    normative: true
+    derived: false
+    attrs:
+      binding: recommended

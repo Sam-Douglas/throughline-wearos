@@ -1,6 +1,6 @@
 uid: GDL-0014
 type: guideline
-status: proposed
+status: ratified
 title: No scroll bar unless the whole view scrolls
 text: A screen shows a scroll bar only if its entire view scrolls. A picker screen
   shows none, because only its columns scroll.
@@ -21,3 +21,15 @@ links:
 attrs:
   binding: recommended
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T21:42:04Z'
+  fingerprint: sha256:eb1a493222cf1aae6de44067023a4babb36db872bf0cb7579abd0ae5ee51ff9c
+  content:
+    type: guideline
+    text: A screen shows a scroll bar only if its entire view scrolls. A picker screen
+      shows none, because only its columns scroll.
+    normative: true
+    derived: false
+    attrs:
+      binding: recommended

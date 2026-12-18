@@ -22,11 +22,12 @@ attrs:
   origin: ai
 ratifications:
 - by: Sam Douglas
-  at: '2026-12-18T18:08:54Z'
-  fingerprint: sha256:e4533ad1048020c80bb27f95cf3e93fe6544d6b26a9809b066a68ff3717d10ab
+  at: '2026-12-18T21:41:55Z'
+  fingerprint: sha256:e19aaea068526fe7799b49aec6b01d222b2f5ebc8f838155d97a629da547178e
   content:
     type: checklist_item
-    text: A scrollable view shows its scroll bar when the user interacts with it.
+    text: A view that scrolls as a whole shows its scroll bar when the user interacts
+      with it.
     normative: true
     derived: false
     attrs:

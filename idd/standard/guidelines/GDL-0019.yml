@@ -1,6 +1,6 @@
 uid: GDL-0019
 type: guideline
-status: proposed
+status: ratified
 title: The primary action is near the top of a long page
 text: On a long page, an unambiguous primary action is near the top, not at the bottom.
 normative: true
@@ -14,3 +14,15 @@ links:
 attrs:
   binding: recommended
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T21:42:07Z'
+  fingerprint: sha256:b14fa37da2cd61bc662f8d606f57f1a19990d18ca74c0eb48940e8ca0c930958
+  content:
+    type: guideline
+    text: On a long page, an unambiguous primary action is near the top, not at the
+      bottom.
+    normative: true
+    derived: false
+    attrs:
+      binding: recommended
