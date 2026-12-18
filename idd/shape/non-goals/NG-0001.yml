@@ -1,0 +1,13 @@
+uid: NG-0001
+type: non_goal
+status: proposed
+title: No requirements register
+text: The standard restates Google's rules and makes none of its own. The checklist
+  and guidelines registers hold those rules, and consumers write the requirements.
+rationale: Considered because tl init gives one.
+normative: false
+links:
+- target: DOM-0001
+  type: derives_from
+attrs:
+  origin: ai

@@ -1,0 +1,18 @@
+uid: DEC-0003
+type: decision
+status: proposed
+title: Sources register
+text: Holds one item per Google page, with its URL, its own date and the day of the
+  read. A re-read amends the item, and tl flags every rule resting on it.
+normative: true
+links:
+- target: NEED-0002
+  type: derives_from
+  stamp: sha256:346abfd5f6cb64c1d9f143a41f8d95aa50447314ed3e160cb05ab7fa39862094
+attrs:
+  kind: register
+  prefix: SRC
+  dir: sources
+  item_type: source
+  grounding: root
+  origin: ai

@@ -1,0 +1,18 @@
+uid: DEC-0006
+type: decision
+status: proposed
+title: Non-goals register
+text: Holds one item per checklist ID that does not apply, with the ID in source_ref
+  and the reason. Watch face IDs and retired IDs go here.
+normative: true
+links:
+- target: NEED-0001
+  type: derives_from
+  stamp: sha256:08e55680f14e2318fadc7aed398a43b3ca4b9c99fdb2c120527e95206ef468d3
+attrs:
+  kind: register
+  prefix: NG
+  dir: non-goals
+  item_type: non_goal
+  grounding: root
+  origin: ai

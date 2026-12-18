@@ -1,0 +1,21 @@
+uid: DEC-0005
+type: decision
+status: proposed
+title: Guidelines register
+text: Holds one item per Google rule outside the checklist. Its binding attribute
+  says whether Play enforces the rule or Google only recommends it.
+normative: true
+links:
+- target: NEED-0004
+  type: derives_from
+  stamp: sha256:eaa75a606f6b41ad15bb8209f44cb7c29123d08a4835da7835fca188184e2ab6
+- target: NEED-0002
+  type: derives_from
+  stamp: sha256:346abfd5f6cb64c1d9f143a41f8d95aa50447314ed3e160cb05ab7fa39862094
+attrs:
+  kind: register
+  prefix: GDL
+  dir: guidelines
+  item_type: guideline
+  grounding: grounded
+  origin: ai

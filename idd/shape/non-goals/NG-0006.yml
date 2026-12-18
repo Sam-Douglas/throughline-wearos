@@ -1,0 +1,11 @@
+uid: NG-0006
+type: non_goal
+status: proposed
+title: No glossary register
+text: If the standard needs a glossary, tl:glossary builds it as a separate graph.
+normative: false
+links:
+- target: DOM-0001
+  type: derives_from
+attrs:
+  origin: ai

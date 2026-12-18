@@ -1,0 +1,13 @@
+uid: NG-0002
+type: non_goal
+status: proposed
+title: No non-functional register
+text: Wear OS rules mix functional and non-functional concerns. A split by that line
+  would put the checklist in two registers.
+rationale: Considered because tl init gives one.
+normative: false
+links:
+- target: NEED-0001
+  type: derives_from
+attrs:
+  origin: ai

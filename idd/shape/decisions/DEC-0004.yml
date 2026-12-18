@@ -1,0 +1,21 @@
+uid: DEC-0004
+type: decision
+status: proposed
+title: Checklist register
+text: Holds one item per Wear OS quality checklist ID that applies to apps or tiles,
+  with the ID in source_ref. Play enforces every item here.
+normative: true
+links:
+- target: NEED-0001
+  type: derives_from
+  stamp: sha256:08e55680f14e2318fadc7aed398a43b3ca4b9c99fdb2c120527e95206ef468d3
+- target: NEED-0004
+  type: derives_from
+  stamp: sha256:eaa75a606f6b41ad15bb8209f44cb7c29123d08a4835da7835fca188184e2ab6
+attrs:
+  kind: register
+  prefix: CHK
+  dir: checklist
+  item_type: checklist_item
+  grounding: grounded
+  origin: ai

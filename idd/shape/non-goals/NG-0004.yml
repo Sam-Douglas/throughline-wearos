@@ -1,0 +1,12 @@
+uid: NG-0004
+type: non_goal
+status: proposed
+title: No risks register
+text: Risk belongs to each app that uses the rules, not to the rules.
+rationale: Considered because a risk register is a common addition.
+normative: false
+links:
+- target: DOM-0001
+  type: derives_from
+attrs:
+  origin: ai

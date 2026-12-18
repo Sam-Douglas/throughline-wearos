@@ -1,0 +1,12 @@
+uid: NG-0007
+type: non_goal
+status: proposed
+title: No single register for all rules
+text: Coverage filters by item type. Checklist items need a type of their own, so
+  one query shows which checklist items nothing meets.
+normative: false
+links:
+- target: NEED-0001
+  type: derives_from
+attrs:
+  origin: ai

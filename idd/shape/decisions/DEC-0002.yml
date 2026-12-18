@@ -1,0 +1,27 @@
+uid: DEC-0002
+type: decision
+status: proposed
+title: Intents register
+text: Holds the statement of why the standard exists. Every rule item derives from
+  it.
+normative: true
+links:
+- target: NEED-0001
+  type: derives_from
+  stamp: sha256:08e55680f14e2318fadc7aed398a43b3ca4b9c99fdb2c120527e95206ef468d3
+- target: NEED-0002
+  type: derives_from
+  stamp: sha256:346abfd5f6cb64c1d9f143a41f8d95aa50447314ed3e160cb05ab7fa39862094
+- target: NEED-0003
+  type: derives_from
+  stamp: sha256:03eaac403630518979ff4d3e8966534ea943eaf654762c941399eeae69505564
+- target: NEED-0004
+  type: derives_from
+  stamp: sha256:eaa75a606f6b41ad15bb8209f44cb7c29123d08a4835da7835fca188184e2ab6
+attrs:
+  kind: register
+  prefix: INT
+  dir: intents
+  item_type: intent
+  grounding: delivery-root
+  origin: ai

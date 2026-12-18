@@ -1,0 +1,12 @@
+uid: NG-0005
+type: non_goal
+status: proposed
+title: No editions register
+text: Git tags are the editions, and each source item holds its page version. A register
+  would hold the same facts twice.
+normative: false
+links:
+- target: NEED-0003
+  type: derives_from
+attrs:
+  origin: ai

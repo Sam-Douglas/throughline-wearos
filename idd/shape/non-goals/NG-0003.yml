@@ -1,0 +1,12 @@
+uid: NG-0003
+type: non_goal
+status: proposed
+title: No tests register
+text: The standard has no code to test. Each consumer verifies its own requirements.
+rationale: Considered because tl init gives one.
+normative: false
+links:
+- target: DOM-0001
+  type: derives_from
+attrs:
+  origin: ai
