@@ -1,53 +1,24 @@
-# Gates the standard and tags each new edition on main.
+# Tags a new edition when a change to the standard reaches main.
 # Carries out NEED-0003 in idd/standard-shape: an edition is a date tag,
 # vYYYY.MM.DD, that never moves, and only a graph that passes
 # `tl check --strict` gets one.
-name: standard
+name: release
 
 on:
-  pull_request:
   push:
     branches: [main]
   workflow_dispatch:
-  # tl moves under this graph, not with it. Consumers compose the standard with
-  # whatever tl they run, so the gate installs the current release, not a pinned
-  # one. This run re-checks the graph on the 1st and 15th of each month even when
-  # nobody changes it, so a new upstream rule shows here first. It never tags.
-  schedule:
-    - cron: "0 6 1,15 * *"
 
 permissions:
   contents: read
 
 jobs:
   check:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v5
-        with:
-          fetch-depth: 0 # tl check compares statuses with earlier commits
-
-      - uses: actions/setup-python@v6
-        with:
-          python-version: "3.12"
-
-      - name: Install tl
-        run: pip install throughline
-
-      - name: Strict check of the standard
-        run: tl -C idd/standard check --strict
-
-      - name: Check of the shape graph
-        run: tl -C idd/standard-shape check
-
-      - name: Docs match the graph
-        run: tl -C idd/standard docs --check docs/standard.md
+    uses: ./.github/workflows/check.yml
 
   tag:
     needs: check
-    if: >-
-      github.ref == 'refs/heads/main' &&
-      (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
       contents: write

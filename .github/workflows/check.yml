@@ -1,0 +1,42 @@
+# Gates the standard. Make the `gate` job a required status check on main,
+# so a pull request cannot merge until it passes. release.yml runs this
+# workflow again before it tags an edition.
+name: check
+
+on:
+  pull_request:
+  workflow_dispatch:
+  workflow_call:
+  # tl moves under this graph, not with it. Consumers compose the standard with
+  # whatever tl they run, so the gate installs the current release, not a pinned
+  # one. This run re-checks the graph on the 1st and 15th of each month even when
+  # nobody changes it, so a new upstream rule shows here first. It never tags.
+  schedule:
+    - cron: "0 6 1,15 * *"
+
+permissions:
+  contents: read
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0 # tl check compares statuses with earlier commits
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install tl
+        run: pip install throughline
+
+      - name: Strict check of the standard
+        run: tl -C idd/standard check --strict
+
+      - name: Check of the shape graph
+        run: tl -C idd/standard-shape check
+
+      - name: Docs match the graph
+        run: tl -C idd/standard docs --check docs/standard.md
