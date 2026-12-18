@@ -1,6 +1,6 @@
 uid: GDL-0004
 type: guideline
-status: proposed
+status: ratified
 title: A standalone app works without a phone
 text: A standalone app offers another route, such as a shortlink or QR code, for
   any step that would need a phone.
@@ -15,3 +15,15 @@ links:
 attrs:
   binding: recommended
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:10:18Z'
+  fingerprint: sha256:140df49ac96f3f7aa6a3d8bc37b0a001d4bf7b5ad033453a7f9925a26e7d4684
+  content:
+    type: guideline
+    text: A standalone app offers another route, such as a shortlink or QR code,
+      for any step that would need a phone.
+    normative: true
+    derived: false
+    attrs:
+      binding: recommended

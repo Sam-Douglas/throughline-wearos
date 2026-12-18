@@ -1,6 +1,6 @@
 uid: CHK-0004
 type: checklist_item
-status: proposed
+status: ratified
 title: Long-running work shows as an ongoing activity
 text: When the app performs a long-running operation for the user, it uses an OngoingActivity
   or a Live Update notification.
@@ -15,3 +15,15 @@ links:
 attrs:
   source_ref: WO-V4
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:08:43Z'
+  fingerprint: sha256:3c22bf491d11714ac4752e889ab9353090a7e6ecd976a2c1fb3430bac0a5dc2a
+  content:
+    type: checklist_item
+    text: When the app performs a long-running operation for the user, it uses an
+      OngoingActivity or a Live Update notification.
+    normative: true
+    derived: false
+    attrs:
+      source_ref: WO-V4

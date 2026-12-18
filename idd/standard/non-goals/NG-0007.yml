@@ -1,6 +1,6 @@
 uid: NG-0007
 type: non_goal
-status: proposed
+status: ratified
 title: 'WO-G6 does not apply: watch faces'
 text: WO-G6 sets a rule for watch face Play listing screenshots. The standard does
   not cover watch faces.
@@ -12,3 +12,15 @@ links:
 attrs:
   source_ref: WO-G6
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:10:38Z'
+  fingerprint: sha256:6f2e5e71f7c54d88c0d9ab9a39fc0835e5b9340c4d4859e83ae7adb2e6ca503f
+  content:
+    type: non_goal
+    text: WO-G6 sets a rule for watch face Play listing screenshots. The standard
+      does not cover watch faces.
+    normative: false
+    derived: false
+    attrs:
+      source_ref: WO-G6

@@ -1,6 +1,6 @@
 uid: SRC-0007
 type: source
-status: proposed
+status: ratified
 title: Android Kotlin style guide
 text: Sets Android's Kotlin rules for source files, formatting, naming and KDoc.
 normative: true
@@ -9,3 +9,15 @@ attrs:
   page_date: '2026-11-25'
   read: '2026-12-18'
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:08:28Z'
+  fingerprint: sha256:b6cd090bc077bffa5c4550602d792e446851f0473a3dc191b78fa96e030c93cf
+  content:
+    type: source
+    text: Sets Android's Kotlin rules for source files, formatting, naming and KDoc.
+    normative: true
+    derived: false
+    attrs:
+      page_date: '2026-11-25'
+      url: https://developer.android.com/kotlin/style-guide

@@ -1,6 +1,6 @@
 uid: CHK-0018
 type: checklist_item
-status: proposed
+status: ratified
 title: The app follows Play policies
 text: The app follows the requirements of the Play Developer Policy Center.
 normative: true
@@ -14,3 +14,14 @@ links:
 attrs:
   source_ref: WO-G1
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:09:27Z'
+  fingerprint: sha256:b78e689f42e0a375f125afd5d05b278d4d954d2987138bee81d0edbef8183a2e
+  content:
+    type: checklist_item
+    text: The app follows the requirements of the Play Developer Policy Center.
+    normative: true
+    derived: false
+    attrs:
+      source_ref: WO-G1

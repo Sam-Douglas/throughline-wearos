@@ -1,6 +1,6 @@
 uid: GDL-0011
 type: guideline
-status: proposed
+status: ratified
 title: The app has a UI layer and a data layer
 text: The app separates at least a UI layer and a data layer, and adds a domain layer
   only where it needs one.
@@ -15,3 +15,15 @@ links:
 attrs:
   binding: recommended
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:10:23Z'
+  fingerprint: sha256:bdbdab3adf15ec599a2e369df94ab92076217f29427539573d4d8b15e395d40d
+  content:
+    type: guideline
+    text: The app separates at least a UI layer and a data layer, and adds a domain
+      layer only where it needs one.
+    normative: true
+    derived: false
+    attrs:
+      binding: recommended

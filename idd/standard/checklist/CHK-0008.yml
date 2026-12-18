@@ -1,6 +1,6 @@
 uid: CHK-0008
 type: checklist_item
-status: proposed
+status: ratified
 title: A tile asks a signed-out user to sign in
 text: If the app has a tile, the tile prompts a user with no active sign-in to sign
   in when the user opens it.
@@ -15,3 +15,15 @@ links:
 attrs:
   source_ref: WO-V9
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:08:58Z'
+  fingerprint: sha256:ba80b2263b8e15aab09053c5dd0336a22dd9a7bddb561687d0bebc924351285f
+  content:
+    type: checklist_item
+    text: If the app has a tile, the tile prompts a user with no active sign-in to
+      sign in when the user opens it.
+    normative: true
+    derived: false
+    attrs:
+      source_ref: WO-V9

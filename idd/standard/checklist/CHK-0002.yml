@@ -1,6 +1,6 @@
 uid: CHK-0002
 type: checklist_item
-status: proposed
+status: ratified
 title: Touch targets are at least 48x48dp
 text: Each touch target in the app is at least 48x48dp.
 normative: true
@@ -14,3 +14,14 @@ links:
 attrs:
   source_ref: WO-V2
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:08:34Z'
+  fingerprint: sha256:8c06292390648f554cacd57df3ee22cef51e7c2c32b4af0c1898055f5c221a90
+  content:
+    type: checklist_item
+    text: Each touch target in the app is at least 48x48dp.
+    normative: true
+    derived: false
+    attrs:
+      source_ref: WO-V2

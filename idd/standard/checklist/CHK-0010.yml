@@ -1,6 +1,6 @@
 uid: CHK-0010
 type: checklist_item
-status: proposed
+status: ratified
 title: Apps and tiles use a black background
 text: Every app screen and every tile uses a black background.
 normative: true
@@ -14,3 +14,14 @@ links:
 attrs:
   source_ref: WO-V13
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:09:05Z'
+  fingerprint: sha256:26a5c3dcf5190bc123d94a0bbc7703c34be6385c7fdf0e7f0a74c0368afa040b
+  content:
+    type: checklist_item
+    text: Every app screen and every tile uses a black background.
+    normative: true
+    derived: false
+    attrs:
+      source_ref: WO-V13

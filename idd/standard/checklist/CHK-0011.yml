@@ -1,6 +1,6 @@
 uid: CHK-0011
 type: checklist_item
-status: proposed
+status: ratified
 title: Text is at least 12sp, or 10sp if not essential
 text: Essential text is at least 12sp, and non-essential text is at least 10sp.
 normative: true
@@ -14,3 +14,14 @@ links:
 attrs:
   source_ref: WO-V14
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:09:08Z'
+  fingerprint: sha256:2df63d20d6b296fed6868372ade70d4c878c921a6b6e5b4bc5425a2061363c49
+  content:
+    type: checklist_item
+    text: Essential text is at least 12sp, and non-essential text is at least 10sp.
+    normative: true
+    derived: false
+    attrs:
+      source_ref: WO-V14

@@ -1,6 +1,6 @@
 uid: NG-0003
 type: non_goal
-status: proposed
+status: ratified
 title: 'WO-P7 does not apply: watch faces'
 text: WO-P7 sets a rule for watch face pixel use in Always-on Display. The standard
   does not cover watch faces.
@@ -12,3 +12,15 @@ links:
 attrs:
   source_ref: WO-P7
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:10:34Z'
+  fingerprint: sha256:40cbe2b1cd71c613577e25dbd71027f73bbd11475fb6fffb0e4dd68d5eb084c7
+  content:
+    type: non_goal
+    text: WO-P7 sets a rule for watch face pixel use in Always-on Display. The standard
+      does not cover watch faces.
+    normative: false
+    derived: false
+    attrs:
+      source_ref: WO-P7

@@ -1,6 +1,6 @@
 uid: CHK-0012
 type: checklist_item
-status: proposed
+status: ratified
 title: The splash screen shows the launcher icon on black
 text: At startup the app shows a 48x48dp app icon on a black background. This splash
   icon matches the launcher icon.
@@ -15,3 +15,15 @@ links:
 attrs:
   source_ref: WO-V15
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:09:11Z'
+  fingerprint: sha256:8368a50d19136b6d408f75f217883c586130d9874ddfe89369c50259baeae67b
+  content:
+    type: checklist_item
+    text: At startup the app shows a 48x48dp app icon on a black background. This
+      splash icon matches the launcher icon.
+    normative: true
+    derived: false
+    attrs:
+      source_ref: WO-V15

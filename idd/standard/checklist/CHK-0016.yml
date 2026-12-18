@@ -1,6 +1,6 @@
 uid: CHK-0016
 type: checklist_item
-status: proposed
+status: ratified
 title: A non-standalone app works with its companion
 text: For a non-standalone app, the companion app connects with the Wear app and
   lets the user use the Wear app as expected.
@@ -18,3 +18,15 @@ links:
 attrs:
   source_ref: WO-P5
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:09:21Z'
+  fingerprint: sha256:48b59c95de70527ee08107c044250d9c14f320fd3e5ef83fedbb814bf0c8f519
+  content:
+    type: checklist_item
+    text: For a non-standalone app, the companion app connects with the Wear app
+      and lets the user use the Wear app as expected.
+    normative: true
+    derived: false
+    attrs:
+      source_ref: WO-P5

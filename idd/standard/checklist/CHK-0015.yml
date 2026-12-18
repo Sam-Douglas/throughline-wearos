@@ -1,6 +1,6 @@
 uid: CHK-0015
 type: checklist_item
-status: proposed
+status: ratified
 title: The app runs its tasks without crashing
 text: The app installs, launches and completes its necessary tasks without crashing.
 normative: true
@@ -14,3 +14,14 @@ links:
 attrs:
   source_ref: WO-P2
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:09:19Z'
+  fingerprint: sha256:2f371a4aa870a6d533cbdbc3666e23e3490559bd853e9981dd3fa74b62b8cdb2
+  content:
+    type: checklist_item
+    text: The app installs, launches and completes its necessary tasks without crashing.
+    normative: true
+    derived: false
+    attrs:
+      source_ref: WO-P2

@@ -1,6 +1,6 @@
 uid: NG-0001
 type: non_goal
-status: proposed
+status: ratified
 title: 'WO-V12 does not apply: watch faces'
 text: WO-V12 sets a rule for how a watch face shows the time. The standard does not
   cover watch faces.
@@ -12,3 +12,15 @@ links:
 attrs:
   source_ref: WO-V12
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:10:31Z'
+  fingerprint: sha256:425d58c59d2760e701d41e85036d9fd68d153a6ebc418bbb45470919e63cb18f
+  content:
+    type: non_goal
+    text: WO-V12 sets a rule for how a watch face shows the time. The standard does
+      not cover watch faces.
+    normative: false
+    derived: false
+    attrs:
+      source_ref: WO-V12

@@ -1,6 +1,6 @@
 uid: CHK-0001
 type: checklist_item
-status: proposed
+status: ratified
 title: Text and controls follow the user's font size
 text: The app follows the font size the user sets in system settings. At a larger
   size, no text or control overlaps another or runs past the screen edge.
@@ -15,3 +15,15 @@ links:
 attrs:
   source_ref: WO-V1
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:08:33Z'
+  fingerprint: sha256:30c1d58dc36523cb8a541f9149904e921b708494d5aaab1bec361364619459c5
+  content:
+    type: checklist_item
+    text: The app follows the font size the user sets in system settings. At a larger
+      size, no text or control overlaps another or runs past the screen edge.
+    normative: true
+    derived: false
+    attrs:
+      source_ref: WO-V1

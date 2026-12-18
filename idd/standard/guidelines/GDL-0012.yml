@@ -1,6 +1,6 @@
 uid: GDL-0012
 type: guideline
-status: proposed
+status: ratified
 title: Each kind of data has one source of truth
 text: Each kind of data has a single source of truth that owns all changes to it
   and exposes it as immutable data.
@@ -15,3 +15,15 @@ links:
 attrs:
   binding: recommended
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:10:24Z'
+  fingerprint: sha256:7a1ba62e25ee761203a9827ff7655865a8f7e17964cdc42b9174370832cf2887
+  content:
+    type: guideline
+    text: Each kind of data has a single source of truth that owns all changes to
+      it and exposes it as immutable data.
+    normative: true
+    derived: false
+    attrs:
+      binding: recommended

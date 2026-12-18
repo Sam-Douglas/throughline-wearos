@@ -1,6 +1,6 @@
 uid: SRC-0003
 type: source
-status: proposed
+status: ratified
 title: Wear OS tile layouts guide
 text: Gives the tile templates and the layout guidance for each kind of tile, with
   slot counts for smaller and larger screens.
@@ -10,3 +10,16 @@ attrs:
   page_date: '2025-05-20'
   read: '2026-12-18'
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:07:43Z'
+  fingerprint: sha256:1aab5b7e1a7a23edd1d238b0079c9adc7c2a98d7a0c2b1f52f9b4a9cbf3725b9
+  content:
+    type: source
+    text: Gives the tile templates and the layout guidance for each kind of tile,
+      with slot counts for smaller and larger screens.
+    normative: true
+    derived: false
+    attrs:
+      page_date: '2025-05-20'
+      url: https://developer.android.com/design/ui/wear/guides/surfaces/tiles-layouts

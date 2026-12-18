@@ -1,6 +1,6 @@
 uid: NG-0014
 type: non_goal
-status: proposed
+status: ratified
 title: 'WO-P4 does not apply: retired'
 text: The checklist retired WO-P4, and it is no longer a requirement.
 normative: false
@@ -11,3 +11,14 @@ links:
 attrs:
   source_ref: WO-P4
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:10:48Z'
+  fingerprint: sha256:9a36a40fbaae5be7249e7386fafcb52d7f4d7890addf4da1a95677338caf44eb
+  content:
+    type: non_goal
+    text: The checklist retired WO-P4, and it is no longer a requirement.
+    normative: false
+    derived: false
+    attrs:
+      source_ref: WO-P4

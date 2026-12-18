@@ -1,6 +1,6 @@
 uid: NG-0005
 type: non_goal
-status: proposed
+status: ratified
 title: 'WO-P10 does not apply: watch faces'
 text: WO-P10 sets a rule for the number of watch face complication slots. The standard
   does not cover watch faces.
@@ -12,3 +12,15 @@ links:
 attrs:
   source_ref: WO-P10
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:10:37Z'
+  fingerprint: sha256:82243baca044191faea7fa7d93edb78b28b5e21b84a2024f21fe1db6ccfff63b
+  content:
+    type: non_goal
+    text: WO-P10 sets a rule for the number of watch face complication slots. The
+      standard does not cover watch faces.
+    normative: false
+    derived: false
+    attrs:
+      source_ref: WO-P10

@@ -1,6 +1,6 @@
 uid: INT-0001
 type: intent
-status: proposed
+status: ratified
 title: Wear OS rules that app graphs cite once
 text: Wear OS app graphs need Google's Wear OS and Play rules as items they can link
   to. The standard restates each rule once, with its source, its version and its
@@ -8,3 +8,15 @@ text: Wear OS app graphs need Google's Wear OS and Play rules as items they can 
 normative: false
 attrs:
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:07:21Z'
+  fingerprint: sha256:3fe9fc2744e036eaf8e65111a44a27f282a6bd6ac0faee3eb657543bfc2fda98
+  content:
+    type: intent
+    text: Wear OS app graphs need Google's Wear OS and Play rules as items they can
+      link to. The standard restates each rule once, with its source, its version
+      and its force, so no app restates them.
+    normative: false
+    derived: false
+    attrs: {}

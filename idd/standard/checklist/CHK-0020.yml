@@ -1,6 +1,6 @@
 uid: CHK-0020
 type: checklist_item
-status: proposed
+status: ratified
 title: App icons follow Play's icon specifications
 text: The app icons follow the Google Play icon design specifications.
 normative: true
@@ -14,3 +14,14 @@ links:
 attrs:
   source_ref: WO-G3
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:09:52Z'
+  fingerprint: sha256:b123a2699c7ffd8fb5adb726489586e9718ef86aa7ca626fa34c63a962eac78e
+  content:
+    type: checklist_item
+    text: The app icons follow the Google Play icon design specifications.
+    normative: true
+    derived: false
+    attrs:
+      source_ref: WO-G3

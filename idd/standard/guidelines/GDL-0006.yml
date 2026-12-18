@@ -1,6 +1,6 @@
 uid: GDL-0006
 type: guideline
-status: proposed
+status: ratified
 title: The Data Layer carries only watch-phone exchange
 text: The app uses the Data Layer API only for exchange between watch and phone.
   It syncs and fetches other data through its own cloud endpoints.
@@ -15,3 +15,15 @@ links:
 attrs:
   binding: recommended
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:10:19Z'
+  fingerprint: sha256:b1c134d101ef20f4910cd1bf54061dfa61d278ce11b692a3d8635706122038fd
+  content:
+    type: guideline
+    text: The app uses the Data Layer API only for exchange between watch and phone.
+      It syncs and fetches other data through its own cloud endpoints.
+    normative: true
+    derived: false
+    attrs:
+      binding: recommended

@@ -1,6 +1,6 @@
 uid: NG-0013
 type: non_goal
-status: proposed
+status: ratified
 title: 'WO-V11 does not apply: retired'
 text: The checklist retired WO-V11, and it is no longer a requirement.
 normative: false
@@ -11,3 +11,14 @@ links:
 attrs:
   source_ref: WO-V11
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:10:46Z'
+  fingerprint: sha256:f5c0c8213ab397fe56235ebcfcd294cda927d258dcf91428294118a00e7a8a19
+  content:
+    type: non_goal
+    text: The checklist retired WO-V11, and it is no longer a requirement.
+    normative: false
+    derived: false
+    attrs:
+      source_ref: WO-V11

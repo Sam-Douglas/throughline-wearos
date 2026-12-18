@@ -1,6 +1,6 @@
 uid: CHK-0019
 type: checklist_item
-status: proposed
+status: ratified
 title: The Play listing describes the Wear app
 text: The Play listing names the app's main features and does not mention Android
   Wear. It mentions any tile or complication the app includes. The listing is in
@@ -16,3 +16,16 @@ links:
 attrs:
   source_ref: WO-G2
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:09:32Z'
+  fingerprint: sha256:eab78e1c30fc230913fbed07ce79580326c59bbfc46104ade063255324c0b63f
+  content:
+    type: checklist_item
+    text: The Play listing names the app's main features and does not mention Android
+      Wear. It mentions any tile or complication the app includes. The listing is
+      in every language the app offers.
+    normative: true
+    derived: false
+    attrs:
+      source_ref: WO-G2

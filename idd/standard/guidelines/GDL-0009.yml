@@ -1,6 +1,6 @@
 uid: GDL-0009
 type: guideline
-status: proposed
+status: ratified
 title: The app follows Material 3 Expressive for Wear OS
 text: The app follows Material 3 Expressive, the Wear OS design system.
 normative: true
@@ -14,3 +14,14 @@ links:
 attrs:
   binding: recommended
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:10:22Z'
+  fingerprint: sha256:a50704e6c411f6c4720b9e3b2672236d819da6115fb46cf7c5f93ade97b88c06
+  content:
+    type: guideline
+    text: The app follows Material 3 Expressive, the Wear OS design system.
+    normative: true
+    derived: false
+    attrs:
+      binding: recommended

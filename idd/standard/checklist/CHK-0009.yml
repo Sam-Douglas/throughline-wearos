@@ -1,6 +1,6 @@
 uid: CHK-0009
 type: checklist_item
-status: proposed
+status: ratified
 title: A tile has a preview
 text: If the app has a tile, the app gives it a preview of its content for the tile
   manager on watch and phone.
@@ -15,3 +15,15 @@ links:
 attrs:
   source_ref: WO-V10
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:09:02Z'
+  fingerprint: sha256:ba3c2bddd502032a6a08539e69f56e9d835252ea77bc5007a37ff8dc9be579ff
+  content:
+    type: checklist_item
+    text: If the app has a tile, the app gives it a preview of its content for the
+      tile manager on watch and phone.
+    normative: true
+    derived: false
+    attrs:
+      source_ref: WO-V10

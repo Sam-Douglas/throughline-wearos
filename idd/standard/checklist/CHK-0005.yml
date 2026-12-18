@@ -1,6 +1,6 @@
 uid: CHK-0005
 type: checklist_item
-status: proposed
+status: ratified
 title: The app keeps its state when it leaves the foreground
 text: The app keeps user and app state when it leaves the foreground, so back navigation
   and other state changes lose no data. When the user returns within minutes, the
@@ -16,3 +16,16 @@ links:
 attrs:
   source_ref: WO-V5
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:08:44Z'
+  fingerprint: sha256:c6b0b430f9ae39aec0d22836682483c4a47f92dc8b04c6a7623cfc91e969729f
+  content:
+    type: checklist_item
+    text: The app keeps user and app state when it leaves the foreground, so back
+      navigation and other state changes lose no data. When the user returns within
+      minutes, the app restores its previous state as closely as it can.
+    normative: true
+    derived: false
+    attrs:
+      source_ref: WO-V5

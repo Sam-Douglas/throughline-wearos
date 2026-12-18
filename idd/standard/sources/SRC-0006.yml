@@ -1,6 +1,6 @@
 uid: SRC-0006
 type: source
-status: proposed
+status: ratified
 title: Play target API level requirements
 text: Sets the API level that new Wear OS apps and updates must target to publish
   on Google Play, with the date each level takes effect.
@@ -9,3 +9,16 @@ attrs:
   url: https://support.google.com/googleplay/android-developer/answer/11926878
   read: '2026-12-18'
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:08:24Z'
+  fingerprint: sha256:4b325463c7eae0b76e2abfcfd16b65cb96515a58d4cd5b3f3baa0422bcd0aa90
+  content:
+    type: source
+    text: Sets the API level that new Wear OS apps and updates must target to publish
+      on Google Play, with the date each level takes effect.
+    normative: true
+    derived: false
+    attrs:
+      page_date: ''
+      url: https://support.google.com/googleplay/android-developer/answer/11926878

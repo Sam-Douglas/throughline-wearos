@@ -1,6 +1,6 @@
 uid: NG-0009
 type: non_goal
-status: proposed
+status: ratified
 title: 'WO-G10 does not apply: watch faces'
 text: WO-G10 sets a rule for the watch face shapes a watch face declares. The standard
   does not cover watch faces.
@@ -12,3 +12,15 @@ links:
 attrs:
   source_ref: WO-G10
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:10:39Z'
+  fingerprint: sha256:27a784e87c0a3ed00a304f1489d21ba2fe9fb146518c44934887f1f513df35e2
+  content:
+    type: non_goal
+    text: WO-G10 sets a rule for the watch face shapes a watch face declares. The
+      standard does not cover watch faces.
+    normative: false
+    derived: false
+    attrs:
+      source_ref: WO-G10

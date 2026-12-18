@@ -1,6 +1,6 @@
 uid: GDL-0010
 type: guideline
-status: proposed
+status: ratified
 title: Kotlin code follows the Android Kotlin style guide
 text: The app's Kotlin code follows the Android Kotlin style guide for source files,
   formatting, naming and KDoc.
@@ -15,3 +15,15 @@ links:
 attrs:
   binding: recommended
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:10:23Z'
+  fingerprint: sha256:c7fb922c272da99d4e768c47f7abc7f30a9189344fa546221eaf6ae3d200a983
+  content:
+    type: guideline
+    text: The app's Kotlin code follows the Android Kotlin style guide for source
+      files, formatting, naming and KDoc.
+    normative: true
+    derived: false
+    attrs:
+      binding: recommended

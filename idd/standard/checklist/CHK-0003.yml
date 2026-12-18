@@ -1,6 +1,6 @@
 uid: CHK-0003
 type: checklist_item
-status: proposed
+status: ratified
 title: Swipe closes almost every screen
 text: The user can swipe to close almost every screen. An ongoing fitness screen
   or a panning screen, such as a map, is exempt but shows a clear close control.
@@ -15,3 +15,15 @@ links:
 attrs:
   source_ref: WO-V3
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:08:39Z'
+  fingerprint: sha256:bcc9cd71faf8946ef2005a64ae1ad9eaf30860cd5ea8abda2cace60c5ecbf50f
+  content:
+    type: checklist_item
+    text: The user can swipe to close almost every screen. An ongoing fitness screen
+      or a panning screen, such as a map, is exempt but shows a clear close control.
+    normative: true
+    derived: false
+    attrs:
+      source_ref: WO-V3

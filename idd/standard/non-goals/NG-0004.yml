@@ -1,6 +1,6 @@
 uid: NG-0004
 type: non_goal
-status: proposed
+status: ratified
 title: 'WO-P8 does not apply: watch faces'
 text: WO-P8 sets a rule for watch face memory use. The standard does not cover watch
   faces.
@@ -12,3 +12,15 @@ links:
 attrs:
   source_ref: WO-P8
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:10:34Z'
+  fingerprint: sha256:6c9786134ec0c0f18b6bd9609947ecfbd8b6beadb4b2579932ea395c3c59ac1c
+  content:
+    type: non_goal
+    text: WO-P8 sets a rule for watch face memory use. The standard does not cover
+      watch faces.
+    normative: false
+    derived: false
+    attrs:
+      source_ref: WO-P8

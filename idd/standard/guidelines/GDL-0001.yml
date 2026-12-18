@@ -1,6 +1,6 @@
 uid: GDL-0001
 type: guideline
-status: proposed
+status: ratified
 title: New apps and updates target API 35 or higher
 text: A new Wear OS app or app update targets Android 15, API level 35, or higher.
   Play applies this from 31 August 2026.
@@ -17,3 +17,15 @@ links:
 attrs:
   binding: enforced
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:10:13Z'
+  fingerprint: sha256:26a4e3ca68204ab28404db1618ecb22f7d619468d5416e453560b873db26803f
+  content:
+    type: guideline
+    text: A new Wear OS app or app update targets Android 15, API level 35, or higher.
+      Play applies this from 31 August 2026.
+    normative: true
+    derived: false
+    attrs:
+      binding: enforced

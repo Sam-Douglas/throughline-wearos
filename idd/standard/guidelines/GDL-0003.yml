@@ -1,6 +1,6 @@
 uid: GDL-0003
 type: guideline
-status: proposed
+status: ratified
 title: The manifest declares the watch hardware feature
 text: The app manifest declares the android.hardware.type.watch feature.
 normative: true
@@ -14,3 +14,14 @@ links:
 attrs:
   binding: enforced
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:10:17Z'
+  fingerprint: sha256:742f64a5b114e501dde6d63ac28afcc7f4b3936d7e8487c720e985d76192d560
+  content:
+    type: guideline
+    text: The app manifest declares the android.hardware.type.watch feature.
+    normative: true
+    derived: false
+    attrs:
+      binding: enforced

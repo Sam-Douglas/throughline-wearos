@@ -1,6 +1,6 @@
 uid: CHK-0017
 type: checklist_item
-status: proposed
+status: ratified
 title: No username or password entry on the watch
 text: The app never asks the user to type a username or password on the watch.
 normative: true
@@ -14,3 +14,14 @@ links:
 attrs:
   source_ref: WO-P6
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:09:24Z'
+  fingerprint: sha256:135f2c68fba20eeb0e75554426ae443c6665a275f1ae308319530d1445999e3f
+  content:
+    type: checklist_item
+    text: The app never asks the user to type a username or password on the watch.
+    normative: true
+    derived: false
+    attrs:
+      source_ref: WO-P6

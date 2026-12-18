@@ -1,6 +1,6 @@
 uid: SRC-0005
 type: source
-status: proposed
+status: ratified
 title: Wear OS Data Layer API overview
 text: Gives the Data Layer clients for exchange between watch and phone, and says
   when to use an app's own cloud endpoints instead.
@@ -10,3 +10,16 @@ attrs:
   page_date: '2026-12-14'
   read: '2026-12-18'
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:08:06Z'
+  fingerprint: sha256:6077366fc84462ff6cae76a73c6ed838f6d19f2b091259c9a04368a7e1a2a334
+  content:
+    type: source
+    text: Gives the Data Layer clients for exchange between watch and phone, and
+      says when to use an app's own cloud endpoints instead.
+    normative: true
+    derived: false
+    attrs:
+      page_date: '2026-12-14'
+      url: https://developer.android.com/training/wearables/data/overview

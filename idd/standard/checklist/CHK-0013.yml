@@ -1,6 +1,6 @@
 uid: CHK-0013
 type: checklist_item
-status: proposed
+status: ratified
 title: Content fits every watch shape
 text: App content fits within the physical display, and no text or control overlaps
   another or runs past the screen edge. The content is at least the size of a 192dp
@@ -16,3 +16,16 @@ links:
 attrs:
   source_ref: WO-V16
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:09:14Z'
+  fingerprint: sha256:2fe9c8e167fc733d11a43561ec5d66dbcd854e369b802d804a22e62c25e0e589
+  content:
+    type: checklist_item
+    text: App content fits within the physical display, and no text or control overlaps
+      another or runs past the screen edge. The content is at least the size of a
+      192dp circle.
+    normative: true
+    derived: false
+    attrs:
+      source_ref: WO-V16

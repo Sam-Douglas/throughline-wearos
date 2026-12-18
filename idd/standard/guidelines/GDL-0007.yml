@@ -1,6 +1,6 @@
 uid: GDL-0007
 type: guideline
-status: proposed
+status: ratified
 title: The app checks for the Data Layer before use
 text: Before it uses the Data Layer API, the app checks that Google Play services
   makes the API available.
@@ -15,3 +15,15 @@ links:
 attrs:
   binding: recommended
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:10:20Z'
+  fingerprint: sha256:6868b6ea8422891bd3845ef4afc55ef723680bdf22187cb9f08ce01bed5b90f7
+  content:
+    type: guideline
+    text: Before it uses the Data Layer API, the app checks that Google Play services
+      makes the API available.
+    normative: true
+    derived: false
+    attrs:
+      binding: recommended

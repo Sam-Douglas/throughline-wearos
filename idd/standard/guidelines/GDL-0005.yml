@@ -1,6 +1,6 @@
 uid: GDL-0005
 type: guideline
-status: proposed
+status: ratified
 title: A non-standalone app finds a missing phone app
 text: A non-standalone app detects when the phone app is missing and prompts the
   user to install it.
@@ -15,3 +15,15 @@ links:
 attrs:
   binding: recommended
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:10:19Z'
+  fingerprint: sha256:b0695419a33bc98d0c5fe420b428c32d26980faf912ec2628426cd588fec92fb
+  content:
+    type: guideline
+    text: A non-standalone app detects when the phone app is missing and prompts
+      the user to install it.
+    normative: true
+    derived: false
+    attrs:
+      binding: recommended

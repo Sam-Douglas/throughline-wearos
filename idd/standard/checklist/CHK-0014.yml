@@ -1,6 +1,6 @@
 uid: CHK-0014
 type: checklist_item
-status: proposed
+status: ratified
 title: The app meets Play's target API level
 text: The app meets Google Play's target API level requirements.
 normative: true
@@ -17,3 +17,14 @@ links:
 attrs:
   source_ref: WO-P1
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:09:17Z'
+  fingerprint: sha256:d1db11739b234679eda27c7ffd887a0c43302a5122414b53829a491cd33ffc8b
+  content:
+    type: checklist_item
+    text: The app meets Google Play's target API level requirements.
+    normative: true
+    derived: false
+    attrs:
+      source_ref: WO-P1

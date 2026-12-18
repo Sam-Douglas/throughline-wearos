@@ -1,6 +1,6 @@
 uid: CHK-0023
 type: checklist_item
-status: proposed
+status: ratified
 title: Paid features come with review credentials
 text: An app with paid features gives login credentials in the Play Console, so that
   the review can test the full app.
@@ -15,3 +15,15 @@ links:
 attrs:
   source_ref: WO-G8
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:10:12Z'
+  fingerprint: sha256:cfd464a8ddc58d1f2d95790bd2db91b6aeac344dcd67fc71da28a93b9cad07fd
+  content:
+    type: checklist_item
+    text: An app with paid features gives login credentials in the Play Console,
+      so that the review can test the full app.
+    normative: true
+    derived: false
+    attrs:
+      source_ref: WO-G8

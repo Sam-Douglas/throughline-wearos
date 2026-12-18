@@ -1,6 +1,6 @@
 uid: CHK-0021
 type: checklist_item
-status: proposed
+status: ratified
 title: Play screenshots show only the current Wear app
 text: The Play listing has at least one 1:1 screenshot of the current app on Wear
   OS. Screenshots show only the app interface, with no transparency, masking, device
@@ -16,3 +16,16 @@ links:
 attrs:
   source_ref: WO-G5
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:09:58Z'
+  fingerprint: sha256:0a6177be78122064890b7b6fb26b7a954e7ed25965fdfcb073aaf5764b81beeb
+  content:
+    type: checklist_item
+    text: The Play listing has at least one 1:1 screenshot of the current app on
+      Wear OS. Screenshots show only the app interface, with no transparency, masking,
+      device frame or added text or graphics.
+    normative: true
+    derived: false
+    attrs:
+      source_ref: WO-G5

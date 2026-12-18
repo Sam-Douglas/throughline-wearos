@@ -1,6 +1,6 @@
 uid: NG-0010
 type: non_goal
-status: proposed
+status: ratified
 title: 'WO-G11 does not apply: watch faces'
 text: WO-G11 sets a rule for the size of a watch face source file. The standard does
   not cover watch faces.
@@ -12,3 +12,15 @@ links:
 attrs:
   source_ref: WO-G11
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:10:39Z'
+  fingerprint: sha256:34eed40ac192557421c97f0f9b3b0ff5481887e95e419c3c27d034071955a28c
+  content:
+    type: non_goal
+    text: WO-G11 sets a rule for the size of a watch face source file. The standard
+      does not cover watch faces.
+    normative: false
+    derived: false
+    attrs:
+      source_ref: WO-G11

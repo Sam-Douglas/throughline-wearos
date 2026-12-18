@@ -1,6 +1,6 @@
 uid: CHK-0007
 type: checklist_item
-status: proposed
+status: ratified
 title: Scrollable views show a scroll bar
 text: A scrollable view shows its scroll bar when the user interacts with it.
 normative: true
@@ -14,3 +14,14 @@ links:
 attrs:
   source_ref: WO-V8
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:08:54Z'
+  fingerprint: sha256:e4533ad1048020c80bb27f95cf3e93fe6544d6b26a9809b066a68ff3717d10ab
+  content:
+    type: checklist_item
+    text: A scrollable view shows its scroll bar when the user interacts with it.
+    normative: true
+    derived: false
+    attrs:
+      source_ref: WO-V8
