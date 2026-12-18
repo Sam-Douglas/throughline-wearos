@@ -1,6 +1,6 @@
 uid: DOM-0001
 type: domain
-status: proposed
+status: ratified
 title: A Wear OS rules standard for app graphs to borrow
 text: A reusable standard of Wear OS and Google Play rules for watch apps and their
   tiles. Wear OS app graphs borrow it by URL and a pinned tag. Each item restates
@@ -36,3 +36,16 @@ links:
   stamp: sha256:79cd03f2f179cc8327ca0ecb1e41f4405d83e0b573e95e57476de1ae1551d37c
 attrs:
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T17:56:15Z'
+  fingerprint: sha256:3bbdc21554b71758b944278f77c5dd272f9368cbc6b1c142a37b77449b0bc2ec
+  content:
+    type: domain
+    text: A reusable standard of Wear OS and Google Play rules for watch apps and
+      their tiles. Wear OS app graphs borrow it by URL and a pinned tag. Each item
+      restates one Google rule and cites its source and version. It holds nothing
+      about any one app, and it does not cover watch faces.
+    normative: true
+    derived: false
+    attrs: {}

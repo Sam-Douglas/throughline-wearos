@@ -1,6 +1,6 @@
 uid: NG-0001
 type: non_goal
-status: proposed
+status: ratified
 title: No requirements register
 text: The standard restates Google's rules and makes none of its own. The checklist
   and guidelines registers hold those rules, and consumers write the requirements.
@@ -11,3 +11,14 @@ links:
   type: derives_from
 attrs:
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T17:56:15Z'
+  fingerprint: sha256:3f4fbf5bd6f70539d1a33de6306c49013645d2ba3321dbc63843e342a58b83d5
+  content:
+    type: non_goal
+    text: The standard restates Google's rules and makes none of its own. The checklist
+      and guidelines registers hold those rules, and consumers write the requirements.
+    normative: false
+    derived: false
+    attrs: {}

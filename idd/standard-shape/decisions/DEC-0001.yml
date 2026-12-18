@@ -1,6 +1,6 @@
 uid: DEC-0001
 type: decision
-status: proposed
+status: ratified
 title: Name the graph standard
 text: The work is a standard, so the graph is idd/standard/. Consumers choose their
   own namespace for it when they borrow it.
@@ -13,3 +13,14 @@ attrs:
   kind: name
   dir: standard
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T17:56:15Z'
+  fingerprint: sha256:5b21ab33a183470c6b7dae180dd9e99015aab5ef7404ac36d6a085e4f5f00fad
+  content:
+    type: decision
+    text: The work is a standard, so the graph is idd/standard/. Consumers choose
+      their own namespace for it when they borrow it.
+    normative: true
+    derived: false
+    attrs: {}

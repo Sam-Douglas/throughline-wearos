@@ -1,6 +1,6 @@
 uid: DEC-0005
 type: decision
-status: proposed
+status: ratified
 title: Guidelines register
 text: Holds one item per Google rule outside the checklist. Its binding attribute
   says whether Play enforces the rule or Google only recommends it.
@@ -19,3 +19,14 @@ attrs:
   item_type: guideline
   grounding: grounded
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T17:56:15Z'
+  fingerprint: sha256:69d2ae0e5f1e809fb50be4f4a2a12cd549fdf4d5414eb4ca857750b23af1d804
+  content:
+    type: decision
+    text: Holds one item per Google rule outside the checklist. Its binding attribute
+      says whether Play enforces the rule or Google only recommends it.
+    normative: true
+    derived: false
+    attrs: {}

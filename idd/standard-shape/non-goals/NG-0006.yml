@@ -1,6 +1,6 @@
 uid: NG-0006
 type: non_goal
-status: proposed
+status: ratified
 title: No glossary register
 text: If the standard needs a glossary, tl:glossary builds it as a separate graph.
 normative: false
@@ -9,3 +9,13 @@ links:
   type: derives_from
 attrs:
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T17:56:15Z'
+  fingerprint: sha256:2cd8d6eb2e9ccf04ab85d24ca1c5603b1620e7bc0c3d5febe36ec20c1670d672
+  content:
+    type: non_goal
+    text: If the standard needs a glossary, tl:glossary builds it as a separate graph.
+    normative: false
+    derived: false
+    attrs: {}

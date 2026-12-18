@@ -1,6 +1,6 @@
 uid: DEC-0003
 type: decision
-status: proposed
+status: ratified
 title: Sources register
 text: Holds one item per Google page, with its URL, its own date and the day of the
   read. A re-read amends the item, and tl flags every rule resting on it.
@@ -16,3 +16,15 @@ attrs:
   item_type: source
   grounding: root
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T17:56:15Z'
+  fingerprint: sha256:e01c30b97487f6aa5097a54f9b110de8b0ef69049b0f8e7a49cca16f83434c44
+  content:
+    type: decision
+    text: Holds one item per Google page, with its URL, its own date and the day
+      of the read. A re-read amends the item, and tl flags every rule resting on
+      it.
+    normative: true
+    derived: false
+    attrs: {}

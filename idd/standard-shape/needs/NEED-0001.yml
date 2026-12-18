@@ -1,6 +1,6 @@
 uid: NEED-0001
 type: need
-status: proposed
+status: ratified
 title: Every in-scope checklist item is an item consumers can cite
 text: Each Wear OS quality checklist item that applies to apps or tiles is one item
   in the standard, with its checklist ID. App graph requirements link to these items,
@@ -18,3 +18,17 @@ links:
   stamp: sha256:3430b9c8994efc4e073c3941fb5aa0b0f22d6752a903b1f430cf5bdde34b095b
 attrs:
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T17:56:15Z'
+  fingerprint: sha256:08e55680f14e2318fadc7aed398a43b3ca4b9c99fdb2c120527e95206ef468d3
+  content:
+    type: need
+    text: Each Wear OS quality checklist item that applies to apps or tiles is one
+      item in the standard, with its checklist ID. App graph requirements link to
+      these items, so coverage shows which checklist items nothing meets before release.
+      The standard also records each watch face ID and retired ID as not applying,
+      with a reason.
+    normative: true
+    derived: false
+    attrs: {}

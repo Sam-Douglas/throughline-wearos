@@ -1,6 +1,6 @@
 uid: NG-0002
 type: non_goal
-status: proposed
+status: ratified
 title: No non-functional register
 text: Wear OS rules mix functional and non-functional concerns. A split by that line
   would put the checklist in two registers.
@@ -11,3 +11,14 @@ links:
   type: derives_from
 attrs:
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T17:56:15Z'
+  fingerprint: sha256:d207112a45eadf58a98c5b62a40285c9e965ca20894a0022aeef682938d73a03
+  content:
+    type: non_goal
+    text: Wear OS rules mix functional and non-functional concerns. A split by that
+      line would put the checklist in two registers.
+    normative: false
+    derived: false
+    attrs: {}

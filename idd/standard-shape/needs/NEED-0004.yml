@@ -1,6 +1,6 @@
 uid: NEED-0004
 type: need
-status: proposed
+status: ratified
 title: Each rule says how strongly it binds
 text: Each rule item states whether Play enforces it or Google only recommends it.
   A consumer can then treat a Play rule as a release gate, and a recommendation as
@@ -20,3 +20,15 @@ links:
   stamp: sha256:79cd03f2f179cc8327ca0ecb1e41f4405d83e0b573e95e57476de1ae1551d37c
 attrs:
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T17:56:15Z'
+  fingerprint: sha256:eaa75a606f6b41ad15bb8209f44cb7c29123d08a4835da7835fca188184e2ab6
+  content:
+    type: need
+    text: Each rule item states whether Play enforces it or Google only recommends
+      it. A consumer can then treat a Play rule as a release gate, and a recommendation
+      as a default it may leave with a reason.
+    normative: true
+    derived: false
+    attrs: {}

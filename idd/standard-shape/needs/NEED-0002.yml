@@ -1,6 +1,6 @@
 uid: NEED-0002
 type: need
-status: proposed
+status: ratified
 title: A changed Google rule flags what rests on it
 text: Each rule item cites the Google page it restates and that page's version as
   read. The version is the page's own date, from its version history or footer, plus
@@ -15,3 +15,16 @@ links:
   stamp: sha256:3bbdc21554b71758b944278f77c5dd272f9368cbc6b1c142a37b77449b0bc2ec
 attrs:
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T17:56:15Z'
+  fingerprint: sha256:346abfd5f6cb64c1d9f143a41f8d95aa50447314ed3e160cb05ab7fa39862094
+  content:
+    type: need
+    text: Each rule item cites the Google page it restates and that page's version
+      as read. The version is the page's own date, from its version history or footer,
+      plus the day of the read. When a page changes, a re-read amends its source
+      item, and tl flags every rule item resting on it.
+    normative: true
+    derived: false
+    attrs: {}

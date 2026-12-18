@@ -1,6 +1,6 @@
 uid: NG-0003
 type: non_goal
-status: proposed
+status: ratified
 title: No tests register
 text: The standard has no code to test. Each consumer verifies its own requirements.
 rationale: Considered because tl init gives one.
@@ -10,3 +10,13 @@ links:
   type: derives_from
 attrs:
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T17:56:15Z'
+  fingerprint: sha256:465ea8a3b572098277ec8c26053663812b19722bf45d4b1e5e0784db70161835
+  content:
+    type: non_goal
+    text: The standard has no code to test. Each consumer verifies its own requirements.
+    normative: false
+    derived: false
+    attrs: {}

@@ -1,6 +1,6 @@
 uid: DEC-0006
 type: decision
-status: proposed
+status: ratified
 title: Non-goals register
 text: Holds one item per checklist ID that does not apply, with the ID in source_ref
   and the reason. Watch face IDs and retired IDs go here.
@@ -16,3 +16,14 @@ attrs:
   item_type: non_goal
   grounding: root
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T17:56:15Z'
+  fingerprint: sha256:40673a385cc89ba05418d63d9d835c16f8519c4671a525774cba1621d29c4eba
+  content:
+    type: decision
+    text: Holds one item per checklist ID that does not apply, with the ID in source_ref
+      and the reason. Watch face IDs and retired IDs go here.
+    normative: true
+    derived: false
+    attrs: {}

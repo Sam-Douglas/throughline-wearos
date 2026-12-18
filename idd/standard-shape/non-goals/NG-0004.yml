@@ -1,6 +1,6 @@
 uid: NG-0004
 type: non_goal
-status: proposed
+status: ratified
 title: No risks register
 text: Risk belongs to each app that uses the rules, not to the rules.
 rationale: Considered because a risk register is a common addition.
@@ -10,3 +10,13 @@ links:
   type: derives_from
 attrs:
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T17:56:15Z'
+  fingerprint: sha256:2d04503432a7421bb993644ea0a7269cfefc1b19ef67ec8c8d6c162d0f63e29a
+  content:
+    type: non_goal
+    text: Risk belongs to each app that uses the rules, not to the rules.
+    normative: false
+    derived: false
+    attrs: {}

@@ -1,6 +1,6 @@
 uid: NG-0007
 type: non_goal
-status: proposed
+status: ratified
 title: No single register for all rules
 text: Coverage filters by item type. Checklist items need a type of their own, so
   one query shows which checklist items nothing meets.
@@ -10,3 +10,14 @@ links:
   type: derives_from
 attrs:
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T17:56:15Z'
+  fingerprint: sha256:6b9729715b1d0d5ef283ecd294be8f0271128659b818c5f365caafce9520730f
+  content:
+    type: non_goal
+    text: Coverage filters by item type. Checklist items need a type of their own,
+      so one query shows which checklist items nothing meets.
+    normative: false
+    derived: false
+    attrs: {}

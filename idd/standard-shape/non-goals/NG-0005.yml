@@ -1,6 +1,6 @@
 uid: NG-0005
 type: non_goal
-status: proposed
+status: ratified
 title: No editions register
 text: Git tags are the editions, and each source item holds its page version. A register
   would hold the same facts twice.
@@ -10,3 +10,14 @@ links:
   type: derives_from
 attrs:
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T17:56:15Z'
+  fingerprint: sha256:fb75a6c0f36807c153a784dd36ad7005d2e8dc303924417058031aa351a509e8
+  content:
+    type: non_goal
+    text: Git tags are the editions, and each source item holds its page version.
+      A register would hold the same facts twice.
+    normative: false
+    derived: false
+    attrs: {}

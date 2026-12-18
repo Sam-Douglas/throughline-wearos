@@ -1,6 +1,6 @@
 uid: DEC-0002
 type: decision
-status: proposed
+status: ratified
 title: Intents register
 text: Holds the statement of why the standard exists. Every rule item derives from
   it.
@@ -25,3 +25,14 @@ attrs:
   item_type: intent
   grounding: delivery-root
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T17:56:15Z'
+  fingerprint: sha256:20567fc1eaa1ee78bf7268b3578326a895ca7bcf3a316bbed5897755c6dbcde8
+  content:
+    type: decision
+    text: Holds the statement of why the standard exists. Every rule item derives
+      from it.
+    normative: true
+    derived: false
+    attrs: {}
