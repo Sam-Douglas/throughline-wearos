@@ -1,0 +1,12 @@
+uid: SRC-0001
+type: source
+status: proposed
+title: Wear OS app quality guidelines
+text: Lists the requirements a Wear OS app must meet to publish on Google Play, each
+  with a WO-V, WO-P or WO-G ID. Its latest version history entry is 15 June 2026.
+normative: true
+attrs:
+  url: https://developer.android.com/develop/adaptive-apps/quality-guidelines/wear-app-quality
+  page_date: '2026-08-06'
+  read: '2026-12-18'
+  origin: ai

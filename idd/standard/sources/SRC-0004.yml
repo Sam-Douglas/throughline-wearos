@@ -1,0 +1,12 @@
+uid: SRC-0004
+type: source
+status: proposed
+title: Standalone and non-standalone Wear OS apps
+text: Defines standalone and non-standalone watch apps by a manifest flag, which
+  Play uses to decide visibility on watches with no paired phone.
+normative: true
+attrs:
+  url: https://developer.android.com/training/wearables/overlays/independent-vs-dependent
+  page_date: '2026-12-09'
+  read: '2026-12-18'
+  origin: ai
