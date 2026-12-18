@@ -12,7 +12,7 @@ normative: true
 links:
 - target: DOM-0001
   type: derives_from
-  stamp: sha256:3bbdc21554b71758b944278f77c5dd272f9368cbc6b1c142a37b77449b0bc2ec
+  stamp: sha256:e262822fdd6984c758e1b2b8d482b4f70b5626ef010512af4cc6bc9daa06361a
 attrs:
   origin: ai
 ratifications:

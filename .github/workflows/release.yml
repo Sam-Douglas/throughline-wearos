@@ -1,7 +1,7 @@
-# Tags a new edition when a change to the standard reaches main.
-# Carries out NEED-0003 in idd/standard-shape: an edition is a date tag,
-# vYYYY.MM.DD, that never moves, and only a graph that passes
-# `tl check --strict` gets one.
+# Releases a new edition when a change to the standard reaches main.
+# NEED-0003 in idd/standard-shape: a tag never moves, and only a graph that
+# passes `tl check --strict` gets one. NEED-0005: each edition is the next
+# number, and its release notes list the items that changed.
 name: release
 
 on:
@@ -16,35 +16,68 @@ jobs:
   check:
     uses: ./.github/workflows/check.yml
 
-  tag:
+  release:
     needs: check
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
       contents: write
     concurrency:
-      group: tag-edition
+      group: release-edition
       cancel-in-progress: false
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v5
         with:
           fetch-depth: 0
 
-      - name: Tag a new edition
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install tl
+        run: pip install throughline
+
+      - name: Tag and release a new edition
         run: |
           set -euo pipefail
-          last=$(git tag --list 'v[0-9][0-9][0-9][0-9].[0-9][0-9].[0-9][0-9]' --sort=-v:refname | head -n 1)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+
+          last=$(git tag --list 'v*' | grep -E '^v[1-9][0-9]*$' | sort -V | tail -n 1 || true)
+
+          # Once only: v1 names the same commit as the last date tag, the
+          # scheme before numbered editions.
+          if [ -z "$last" ]; then
+            dated=$(git tag --list 'v[0-9][0-9][0-9][0-9].[0-9][0-9].[0-9][0-9]' | sort -V | tail -n 1 || true)
+            if [ -n "$dated" ]; then
+              git tag -a v1 "$(git rev-list -n 1 "$dated")" -m "Wear OS standard v1"
+              git push origin refs/tags/v1
+              gh release create v1 --verify-tag --title "v1" \
+                --notes "The first numbered edition. It holds the same standard as $dated."
+              last=v1
+            fi
+          fi
+
           if [ -n "$last" ] && git diff --quiet "$last" HEAD -- idd/standard; then
             echo "idd/standard is unchanged since $last, so no new edition."
             exit 0
           fi
-          tag="v$(date -u +%Y.%m.%d)"
-          if git rev-parse -q --verify "refs/tags/$tag" >/dev/null; then
-            echo "::warning::$tag already exists, and a tag never moves. Run this workflow again on a later day to tag the change."
-            exit 0
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git tag -a "$tag" -m "Wear OS standard, edition $tag"
-          git push origin "refs/tags/$tag"
-          echo "Tagged $tag at $(git rev-parse --short HEAD)." >> "$GITHUB_STEP_SUMMARY"
+
+          next="v$(( ${last#v} + 1 ))"
+          git tag -a "$next" -m "Wear OS standard $next"
+          git push origin "refs/tags/$next"
+          {
+            if [ -n "$last" ]; then
+              echo "Changes to the standard since $last:"
+              echo
+              echo '```'
+              tl -C idd/standard diff "$last" "$next"
+              echo '```'
+            else
+              echo "The first edition of the standard."
+            fi
+          } > notes.md
+          gh release create "$next" --verify-tag --title "$next" --notes-file notes.md
+          echo "Released $next at $(git rev-parse --short HEAD)." >> "$GITHUB_STEP_SUMMARY"

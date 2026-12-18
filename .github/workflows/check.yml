@@ -32,11 +32,13 @@ jobs:
       - name: Install tl
         run: pip install throughline
 
+      # Strict on both graphs: a pull request merges only when every item it
+      # proposes is ratified, so main holds only signed items.
       - name: Strict check of the standard
         run: tl -C idd/standard check --strict
 
-      - name: Check of the shape graph
-        run: tl -C idd/standard-shape check
+      - name: Strict check of the shape graph
+        run: tl -C idd/standard-shape check --strict
 
       - name: Docs match the graph
         run: tl -C idd/standard docs --check docs/standard.md

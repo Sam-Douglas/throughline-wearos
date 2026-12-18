@@ -1,0 +1,26 @@
+uid: NEED-0005
+type: need
+status: ratified
+title: Each edition is the next number
+text: Each edition is a tag one number higher than the last, such as v1 then v2.
+  Its release notes list the items that changed.
+rationale: A number needs no decision, and the release notes and stamped links tell
+  a consumer what changed.
+normative: true
+links:
+- target: DOM-0001
+  type: derives_from
+  stamp: sha256:e262822fdd6984c758e1b2b8d482b4f70b5626ef010512af4cc6bc9daa06361a
+attrs:
+  origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T19:02:27Z'
+  fingerprint: sha256:047956b250ab6190008506dd528240dcc284499522d4490c492231d655a33fdf
+  content:
+    type: need
+    text: Each edition is a tag one number higher than the last, such as v1 then
+      v2. Its release notes list the items that changed.
+    normative: true
+    derived: false
+    attrs: {}
