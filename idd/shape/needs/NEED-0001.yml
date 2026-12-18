@@ -1,0 +1,20 @@
+uid: NEED-0001
+type: need
+status: proposed
+title: Every in-scope checklist item is an item consumers can cite
+text: Each Wear OS quality checklist item that applies to apps or tiles is one item
+  in the standard, with its checklist ID. App graph requirements link to these items,
+  so coverage shows which checklist items nothing meets before release. The standard
+  also records each watch face ID and retired ID as not applying, with a reason.
+rationale: Play reviews Wear OS apps against the checklist, and an unmet item can
+  lead to rejection.
+normative: true
+links:
+- target: DOM-0001
+  type: derives_from
+  stamp: sha256:3bbdc21554b71758b944278f77c5dd272f9368cbc6b1c142a37b77449b0bc2ec
+- target: SRC-0001
+  type: derives_from
+  stamp: sha256:3430b9c8994efc4e073c3941fb5aa0b0f22d6752a903b1f430cf5bdde34b095b
+attrs:
+  origin: ai
