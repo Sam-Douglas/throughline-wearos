@@ -1,0 +1,17 @@
+uid: NEED-0003
+type: need
+status: proposed
+title: Consumers pin an edition that never changes
+text: Each edition is a git tag named for its release date, vYYYY.MM.DD, and a correction
+  is a new tag. Only an edition that passes tl check --strict gets a tag. Consumers
+  pin the URL, the tag and the subdirectory idd/standard, and stamp each link into
+  the standard.
+rationale: tl fetches a moved tag again, so a moved tag would change a consumer's
+  rules with no commit to show it.
+normative: true
+links:
+- target: DOM-0001
+  type: derives_from
+  stamp: sha256:3bbdc21554b71758b944278f77c5dd272f9368cbc6b1c142a37b77449b0bc2ec
+attrs:
+  origin: ai
