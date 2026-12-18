@@ -3,8 +3,8 @@ type: checklist_item
 status: proposed
 title: The Play listing describes the Wear app
 text: The Play listing names the app's main features and does not mention Android
-  Wear. It mentions any tile or complication the app includes, in every language
-  the app offers.
+  Wear. It mentions any tile or complication the app includes. The listing is in
+  every language the app offers.
 normative: true
 links:
 - target: INT-0001
