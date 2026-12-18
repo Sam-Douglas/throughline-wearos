@@ -9,27 +9,30 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # tl moves under this graph, not with it. Consumers compose the standard with
+  # whatever tl they run, so the gate installs the current release, not a pinned
+  # one. This run re-checks the graph on the 1st and 15th of each month even when
+  # nobody changes it, so a new upstream rule shows here first. It never tags.
+  schedule:
+    - cron: "0 6 1,15 * *"
 
 permissions:
   contents: read
-
-env:
-  THROUGHLINE_VERSION: "6.2.1"
 
 jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           fetch-depth: 0 # tl check compares statuses with earlier commits
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
       - name: Install tl
-        run: pip install "throughline==${THROUGHLINE_VERSION}"
+        run: pip install throughline
 
       - name: Strict check of the standard
         run: tl -C idd/standard check --strict
@@ -37,9 +40,14 @@ jobs:
       - name: Check of the shape graph
         run: tl -C idd/standard-shape check
 
+      - name: Docs match the graph
+        run: tl -C idd/standard docs --check docs/standard.md
+
   tag:
     needs: check
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -47,7 +55,7 @@ jobs:
       group: tag-edition
       cancel-in-progress: false
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           fetch-depth: 0
 

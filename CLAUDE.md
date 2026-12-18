@@ -12,6 +12,9 @@ tiles. Wear OS app graphs borrow it by URL, a pinned tag and
 - Each item is one focused statement in one or two short sentences.
 - A rationale is at most one sentence.
 - Run the `tl:wording` check on new or amended items before you hand them over.
+- After any change to `idd/standard/`, ratifications included, run
+  `tl -C idd/standard docs docs/standard.md` from the repo root. CI fails when
+  `docs/standard.md` and the graph disagree.
 
 ## Working rules
 
@@ -20,4 +23,3 @@ tiles. Wear OS app graphs borrow it by URL, a pinned tag and
 - CI tags editions: `.github/workflows/standard.yml` tags `main` with `vYYYY.MM.DD`
   after `tl -C idd/standard check --strict` passes. Do not tag by hand.
 - Work on a branch, not `main`.
-- Commit messages carry no Co-Authored-By trailer.
