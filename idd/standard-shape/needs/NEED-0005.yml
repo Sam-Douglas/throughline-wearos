@@ -15,13 +15,12 @@ attrs:
   origin: ai
 ratifications:
 - by: Sam Douglas
-  at: '2026-12-18T18:57:56Z'
-  fingerprint: sha256:f895cbed684b2c7ed9d7dec6e9e7fe20ff06b35c28fa75deb9608a39f91a0f7a
+  at: '2026-12-18T19:02:27Z'
+  fingerprint: sha256:047956b250ab6190008506dd528240dcc284499522d4490c492231d655a33fdf
   content:
     type: need
-    text: Each edition is a semantic version tag. A major bump adds, tightens or
-      removes a rule that Play enforces, or removes any item. A minor bump adds or
-      changes a recommendation, and a patch changes wording only.
+    text: Each edition is a tag one number higher than the last, such as v1 then
+      v2. Its release notes list the items that changed.
     normative: true
     derived: false
     attrs: {}
