@@ -1,6 +1,6 @@
 uid: NEED-0005
 type: need
-status: proposed
+status: ratified
 title: An edition's version says how it affects consumers
 text: Each edition is a semantic version tag. A major bump adds, tightens or removes
   a rule that Play enforces, or removes any item. A minor bump adds or changes a
@@ -14,3 +14,15 @@ links:
   stamp: sha256:e262822fdd6984c758e1b2b8d482b4f70b5626ef010512af4cc6bc9daa06361a
 attrs:
   origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T18:57:56Z'
+  fingerprint: sha256:f895cbed684b2c7ed9d7dec6e9e7fe20ff06b35c28fa75deb9608a39f91a0f7a
+  content:
+    type: need
+    text: Each edition is a semantic version tag. A major bump adds, tightens or
+      removes a rule that Play enforces, or removes any item. A minor bump adds or
+      changes a recommendation, and a patch changes wording only.
+    normative: true
+    derived: false
+    attrs: {}

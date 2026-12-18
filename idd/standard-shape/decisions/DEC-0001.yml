@@ -8,7 +8,7 @@ normative: true
 links:
 - target: DOM-0001
   type: derives_from
-  stamp: sha256:d18b9c343fa73b71d6e819bd46817f51c26d6fd64ada84450836c0314cc4f7f9
+  stamp: sha256:e262822fdd6984c758e1b2b8d482b4f70b5626ef010512af4cc6bc9daa06361a
 attrs:
   kind: name
   dir: standard
