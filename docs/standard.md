@@ -13,7 +13,7 @@ nothing about any one app. It holds
 <!-- tl:end -->
 checklist items,
 <!-- tl:count item.type = 'guideline' -->
-13
+21
 <!-- tl:end -->
 guidelines and
 <!-- tl:count item.type = 'non_goal' -->
@@ -125,11 +125,13 @@ holds its checklist ID.
 
 *Ratified by:* Sam Douglas
 
-**CHK-0007 — Scrollable views show a scroll bar** — `checklist_item`, status `ratified`
+**CHK-0007 — A view that scrolls as a whole shows a scroll bar** — `checklist_item`, status `ratified`
 
-> A scrollable view shows its scroll bar when the user interacts with it.
+> A view that scrolls as a whole shows its scroll bar when the user interacts with it.
 
-*Derives from:* INT-0001, SRC-0001
+*Rationale:* WO-V8 links to Google's best-practices page, which limits the scroll bar to a view that scrolls as a whole.
+
+*Derives from:* INT-0001, SRC-0001, SRC-0009
 
 **source_ref**: WO-V8 · **origin**: ai
 
@@ -436,6 +438,79 @@ An app may depart from a recommendation. Record the reason in your graph.
 **binding**: recommended · **origin**: ai
 
 *Ratified by:* Sam Douglas
+
+**GDL-0014 — No scroll bar unless the whole view scrolls** — `guideline`, status `proposed`
+
+> A screen shows a scroll bar only if its entire view scrolls. A picker screen shows none, because only its columns scroll.
+
+*Derives from:* INT-0001, SRC-0009, SRC-0010
+*Refines:* CHK-0007
+
+**binding**: recommended · **origin**: ai
+
+**GDL-0015 — Screens show a clock, except brief ones and pickers** — `guideline`, status `proposed`
+
+> An app screen shows a clock with the current time at the top. A temporary dialog, a confirmation or a picker shows no clock.
+
+*Derives from:* INT-0001, SRC-0009
+*Relates:* NG-0013
+
+**binding**: recommended · **origin**: ai
+
+**GDL-0016 — A screen scrolls in one direction** — `guideline`, status `proposed`
+
+> An app screen uses a vertical layout and does not combine vertical and horizontal scrolling. A panning screen, such as a map, is exempt.
+
+*Rationale:* CHK-0003 allows panning screens, so this rule does not forbid them.
+
+*Derives from:* INT-0001, SRC-0009
+*Relates:* CHK-0003
+
+**binding**: recommended · **origin**: ai
+
+**GDL-0017 — Actions are inline, with an icon and a label** — `guideline`, status `proposed`
+
+> The app shows every action inline, including the entry points to settings and preferences. An action has both an icon and a label when possible.
+
+*Rationale:* Google's own picker example confirms with an icon alone, so a label is not absolute.
+
+*Derives from:* INT-0001, SRC-0009
+
+**binding**: recommended · **origin**: ai
+
+**GDL-0018 — Labels orient the user in long mixed content** — `guideline`, status `proposed`
+
+> A long view with mixed content uses section breaks and labels to orient the user. A dialog with a single content type has no label.
+
+*Derives from:* INT-0001, SRC-0009
+
+**binding**: recommended · **origin**: ai
+
+**GDL-0019 — The primary action is near the top of a long page** — `guideline`, status `proposed`
+
+> On a long page, an unambiguous primary action is near the top, not at the bottom.
+
+*Derives from:* INT-0001, SRC-0009
+
+**binding**: recommended · **origin**: ai
+
+**GDL-0020 — Non-scrolling screens fill the display** — `guideline`, status `proposed`
+
+> On a non-scrolling screen, content fills the width and height inside the margins at every screen size. No component keeps a fixed width that leaves space unused.
+
+*Derives from:* INT-0001, SRC-0009
+*Refines:* CHK-0013
+
+**binding**: recommended · **origin**: ai
+
+**GDL-0021 — Outer margins are percentages** — `guideline`, status `proposed`
+
+> The app sets outer margins as percentages of the screen size. The display then does not clip content at the top or bottom.
+
+*Derives from:* INT-0001, SRC-0009
+*Refines:* CHK-0013
+
+**binding**: recommended · **origin**: ai
 <!-- tl:end -->
 
 ## Checklist IDs that do not apply
@@ -528,4 +603,16 @@ Each source records the page, the page's own date and the day of the read.
 **url**: https://developer.android.com/topic/architecture · **page_date**: 2026-10-05 · **read**: 2026-12-18 · **origin**: ai
 
 *Ratified by:* Sam Douglas
+
+**SRC-0009 — Best practices for designing Wear OS apps** — `source`, status `proposed`
+
+> Gives do and don't examples for app screens: layout, time, actions, labels, scroll bar, screen sizes and margins. WO-V8 links to its scroll bar section.
+
+**url**: https://developer.android.com/design/ui/wear/guides/surfaces/apps/best-practices · **page_date**: 2025-05-20 · **read**: 2026-12-18 · **origin**: ai
+
+**SRC-0010 — Wear OS non-scrolling app layouts** — `source`, status `proposed`
+
+> Lists the screens that do not scroll as a whole, which include steppers, time pickers and date pickers. It says a picker has scrollable sections.
+
+**url**: https://developer.android.com/design/ui/wear/guides/surfaces/apps/layouts/non-scrolling · **page_date**: 2025-08-25 · **read**: 2026-12-18 · **origin**: ai
 <!-- tl:end -->

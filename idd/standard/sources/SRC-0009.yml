@@ -1,0 +1,12 @@
+uid: SRC-0009
+type: source
+status: proposed
+title: Best practices for designing Wear OS apps
+text: 'Gives do and don''t examples for app screens: layout, time, actions, labels,
+  scroll bar, screen sizes and margins. WO-V8 links to its scroll bar section.'
+normative: true
+attrs:
+  url: https://developer.android.com/design/ui/wear/guides/surfaces/apps/best-practices
+  page_date: '2025-05-20'
+  read: '2026-12-18'
+  origin: ai
