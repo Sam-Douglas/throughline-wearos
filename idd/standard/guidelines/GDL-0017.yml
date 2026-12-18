@@ -1,0 +1,31 @@
+uid: GDL-0017
+type: guideline
+status: ratified
+title: Actions are inline, with an icon and a label
+text: The app shows every action inline, including the entry points to settings and
+  preferences. An action has both an icon and a label when possible.
+rationale: Google's own picker example confirms with an icon alone, so a label is
+  not absolute.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:3fe9fc2744e036eaf8e65111a44a27f282a6bd6ac0faee3eb657543bfc2fda98
+- target: SRC-0009
+  type: derives_from
+  stamp: sha256:533da9240f7979f5e4b1f3f81735c6bdfa4153775d8a59bae1f267983fbcf8e6
+attrs:
+  binding: recommended
+  origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T21:42:05Z'
+  fingerprint: sha256:744bdd54a4e457f643dab30be38681b671aa75e382ffc51bcf75ac645d9b6714
+  content:
+    type: guideline
+    text: The app shows every action inline, including the entry points to settings
+      and preferences. An action has both an icon and a label when possible.
+    normative: true
+    derived: false
+    attrs:
+      binding: recommended

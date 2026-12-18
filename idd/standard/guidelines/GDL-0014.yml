@@ -1,0 +1,35 @@
+uid: GDL-0014
+type: guideline
+status: ratified
+title: No scroll bar unless the whole view scrolls
+text: A screen shows a scroll bar only if its entire view scrolls. A picker screen
+  shows none, because only its columns scroll.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:3fe9fc2744e036eaf8e65111a44a27f282a6bd6ac0faee3eb657543bfc2fda98
+- target: SRC-0009
+  type: derives_from
+  stamp: sha256:533da9240f7979f5e4b1f3f81735c6bdfa4153775d8a59bae1f267983fbcf8e6
+- target: SRC-0010
+  type: derives_from
+  stamp: sha256:042f47c151485723281cb5e86887c751db8c0257ebf08d7c21da6cc2bf139bf0
+- target: CHK-0007
+  type: refines
+  stamp: sha256:e19aaea068526fe7799b49aec6b01d222b2f5ebc8f838155d97a629da547178e
+attrs:
+  binding: recommended
+  origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T21:42:04Z'
+  fingerprint: sha256:eb1a493222cf1aae6de44067023a4babb36db872bf0cb7579abd0ae5ee51ff9c
+  content:
+    type: guideline
+    text: A screen shows a scroll bar only if its entire view scrolls. A picker screen
+      shows none, because only its columns scroll.
+    normative: true
+    derived: false
+    attrs:
+      binding: recommended

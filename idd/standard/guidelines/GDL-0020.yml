@@ -1,0 +1,33 @@
+uid: GDL-0020
+type: guideline
+status: ratified
+title: Non-scrolling screens fill the display
+text: On a non-scrolling screen, content fills the width and height inside the margins
+  at every screen size. No component keeps a fixed width that leaves space unused.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:3fe9fc2744e036eaf8e65111a44a27f282a6bd6ac0faee3eb657543bfc2fda98
+- target: SRC-0009
+  type: derives_from
+  stamp: sha256:533da9240f7979f5e4b1f3f81735c6bdfa4153775d8a59bae1f267983fbcf8e6
+- target: CHK-0013
+  type: refines
+  stamp: sha256:2fe9c8e167fc733d11a43561ec5d66dbcd854e369b802d804a22e62c25e0e589
+attrs:
+  binding: recommended
+  origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T21:42:07Z'
+  fingerprint: sha256:b0b33a07e735c4cf2d42191ca53cbc3ab3a3be8449f4b80a7b61be6ff0c2056b
+  content:
+    type: guideline
+    text: On a non-scrolling screen, content fills the width and height inside the
+      margins at every screen size. No component keeps a fixed width that leaves
+      space unused.
+    normative: true
+    derived: false
+    attrs:
+      binding: recommended

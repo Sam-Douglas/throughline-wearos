@@ -1,8 +1,11 @@
 uid: CHK-0007
 type: checklist_item
 status: ratified
-title: Scrollable views show a scroll bar
-text: A scrollable view shows its scroll bar when the user interacts with it.
+title: A view that scrolls as a whole shows a scroll bar
+text: A view that scrolls as a whole shows its scroll bar when the user interacts
+  with it.
+rationale: WO-V8 links to Google's best-practices page, which limits the scroll bar
+  to a view that scrolls as a whole.
 normative: true
 links:
 - target: INT-0001
@@ -11,16 +14,20 @@ links:
 - target: SRC-0001
   type: derives_from
   stamp: sha256:ea9a09f170375d99335dd12250b8be4b0ee09fc4c5f86f495c226b0a8d510809
+- target: SRC-0009
+  type: derives_from
+  stamp: sha256:533da9240f7979f5e4b1f3f81735c6bdfa4153775d8a59bae1f267983fbcf8e6
 attrs:
   source_ref: WO-V8
   origin: ai
 ratifications:
 - by: Sam Douglas
-  at: '2026-12-18T18:08:54Z'
-  fingerprint: sha256:e4533ad1048020c80bb27f95cf3e93fe6544d6b26a9809b066a68ff3717d10ab
+  at: '2026-12-18T21:41:55Z'
+  fingerprint: sha256:e19aaea068526fe7799b49aec6b01d222b2f5ebc8f838155d97a629da547178e
   content:
     type: checklist_item
-    text: A scrollable view shows its scroll bar when the user interacts with it.
+    text: A view that scrolls as a whole shows its scroll bar when the user interacts
+      with it.
     normative: true
     derived: false
     attrs:

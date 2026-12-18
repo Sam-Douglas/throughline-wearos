@@ -1,0 +1,25 @@
+uid: SRC-0010
+type: source
+status: ratified
+title: Wear OS non-scrolling app layouts
+text: Lists the screens that do not scroll as a whole, which include steppers, time
+  pickers and date pickers. It says a picker has scrollable sections.
+normative: true
+attrs:
+  url: https://developer.android.com/design/ui/wear/guides/surfaces/apps/layouts/non-scrolling
+  page_date: '2025-08-25'
+  read: '2026-12-18'
+  origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T21:42:03Z'
+  fingerprint: sha256:042f47c151485723281cb5e86887c751db8c0257ebf08d7c21da6cc2bf139bf0
+  content:
+    type: source
+    text: Lists the screens that do not scroll as a whole, which include steppers,
+      time pickers and date pickers. It says a picker has scrollable sections.
+    normative: true
+    derived: false
+    attrs:
+      page_date: '2025-08-25'
+      url: https://developer.android.com/design/ui/wear/guides/surfaces/apps/layouts/non-scrolling

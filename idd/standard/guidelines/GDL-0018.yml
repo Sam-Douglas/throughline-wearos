@@ -1,0 +1,29 @@
+uid: GDL-0018
+type: guideline
+status: ratified
+title: Labels orient the user in long mixed content
+text: A long view with mixed content uses section breaks and labels to orient the
+  user. A dialog with a single content type has no label.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:3fe9fc2744e036eaf8e65111a44a27f282a6bd6ac0faee3eb657543bfc2fda98
+- target: SRC-0009
+  type: derives_from
+  stamp: sha256:533da9240f7979f5e4b1f3f81735c6bdfa4153775d8a59bae1f267983fbcf8e6
+attrs:
+  binding: recommended
+  origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T21:42:06Z'
+  fingerprint: sha256:e87b9148a6be1e44656bf9c6b78f3ea4eac73c924d93d6b165244f01f4db9a77
+  content:
+    type: guideline
+    text: A long view with mixed content uses section breaks and labels to orient
+      the user. A dialog with a single content type has no label.
+    normative: true
+    derived: false
+    attrs:
+      binding: recommended

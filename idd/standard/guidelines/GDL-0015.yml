@@ -1,0 +1,36 @@
+uid: GDL-0015
+type: guideline
+status: ratified
+title: Screens show a clock, except brief ones
+text: An app screen shows a clock with the current time at the top. A screen the
+  user sees only briefly, such as a confirmation or a picker that sets one value,
+  shows no clock.
+rationale: Google's reason is that the user sees such a screen only briefly, so a
+  picker on a main screen keeps its clock.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:3fe9fc2744e036eaf8e65111a44a27f282a6bd6ac0faee3eb657543bfc2fda98
+- target: SRC-0009
+  type: derives_from
+  stamp: sha256:533da9240f7979f5e4b1f3f81735c6bdfa4153775d8a59bae1f267983fbcf8e6
+- target: NG-0013
+  type: relates
+  stamp: sha256:f5c0c8213ab397fe56235ebcfcd294cda927d258dcf91428294118a00e7a8a19
+attrs:
+  binding: recommended
+  origin: ai
+ratifications:
+- by: Sam Douglas
+  at: '2026-12-18T21:42:04Z'
+  fingerprint: sha256:58607f132c6ff8d4042ee8f3ca87b468b30e6fbdd2449dcd0e74d308078c855a
+  content:
+    type: guideline
+    text: An app screen shows a clock with the current time at the top. A screen
+      the user sees only briefly, such as a confirmation or a picker that sets one
+      value, shows no clock.
+    normative: true
+    derived: false
+    attrs:
+      binding: recommended
