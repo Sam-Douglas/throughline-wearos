@@ -13,7 +13,7 @@ nothing about any one app. It holds
 <!-- tl:end -->
 checklist items,
 <!-- tl:count item.type = 'guideline' -->
-21
+22
 <!-- tl:end -->
 guidelines and
 <!-- tl:count item.type = 'non_goal' -->
@@ -321,6 +321,14 @@ holds its checklist ID.
 **binding**: enforced · **origin**: ai
 
 *Ratified by:* Sam Douglas
+
+**GDL-0022 — Apps support 64-bit devices** — `guideline`, status `proposed`
+
+> A Wear OS app supports 64-bit devices. Google requires this from 15 September 2026.
+
+*Derives from:* INT-0001, SRC-0001
+
+**binding**: enforced · **origin**: ai
 <!-- tl:end -->
 
 ## Guidelines that Google recommends
