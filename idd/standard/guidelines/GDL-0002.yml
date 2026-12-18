@@ -12,8 +12,10 @@ links:
 - target: SRC-0004
   type: derives_from
   stamp: sha256:a41b840b14827e728d58a28475be1186888a4afe3f1abe926a3ba8d32d140dc0
+- target: NG-0014
+  type: relates
 attrs:
-  binding: enforced
+  binding: recommended
   origin: ai
 ratifications:
 - by: Sam Douglas

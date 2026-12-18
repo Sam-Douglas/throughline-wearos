@@ -3,7 +3,7 @@ type: guideline
 status: ratified
 title: Tiles use a layout template
 text: Each tile builds on a tile layout template, and keeps the template's label,
-  progress indicator and bottom chip as designed.
+  progress indicator and bottom chip in their template style and position.
 normative: true
 links:
 - target: INT-0001

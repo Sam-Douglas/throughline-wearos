@@ -1,9 +1,9 @@
 uid: GDL-0005
 type: guideline
 status: ratified
-title: A non-standalone app finds a missing phone app
-text: A non-standalone app detects when the phone app is missing and prompts the
-  user to install it.
+title: A non-standalone app finds a missing companion app
+text: A non-standalone app detects when its companion app is missing and prompts
+  the user to install it.
 normative: true
 links:
 - target: INT-0001

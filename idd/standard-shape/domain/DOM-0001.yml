@@ -5,9 +5,9 @@ title: A Wear OS rules standard for app graphs to borrow
 text: A reusable standard of Wear OS and Google Play rules for watch apps and their
   tiles. Wear OS app graphs borrow it by URL and a pinned tag. Each item restates
   one Google rule and cites its source and version. It holds nothing about any one
-  app, and it does not cover watch faces.
-rationale: Watch faces use Watch Face Format, a separate kind of artifact with its
-  own rules.
+  app, and it does not cover watch faces or complications.
+rationale: Watch faces use Watch Face Format with rules of their own, and the owner
+  excluded complications on 18 December 2026.
 normative: true
 links:
 - target: SRC-0001
