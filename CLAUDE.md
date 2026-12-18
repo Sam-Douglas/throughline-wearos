@@ -17,6 +17,7 @@ tiles. Wear OS app graphs borrow it by URL, a pinned tag and
 
 - Only a person ratifies. Never ratify an item, and never sign for anyone.
 - Never move or delete a tag. A correction is a new tag.
-- Tag an edition only when `tl -C idd/standard check --strict` passes.
+- CI tags editions: `.github/workflows/standard.yml` tags `main` with `vYYYY.MM.DD`
+  after `tl -C idd/standard check --strict` passes. Do not tag by hand.
 - Work on a branch, not `main`.
 - Commit messages carry no Co-Authored-By trailer.
